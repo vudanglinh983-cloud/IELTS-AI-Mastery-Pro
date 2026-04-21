@@ -20,6 +20,27 @@ export interface SkillProgress {
   icon: string;
 }
 
+export interface ReadingQuestion {
+  id: string;
+  type: 'true_false' | 'multiple_choice' | 'matching_heading';
+  question: string;
+  options?: string[];
+  answer: string;
+  explanation: string;
+}
+
+export interface ReadingLesson {
+  id: string;
+  type: 'reading';
+  title: string;
+  passage: string;
+  questions: ReadingQuestion[];
+  level: 'B1' | 'B2' | 'C1';
+  topic: string;
+  estimated_time: number;
+  sourceUrl?: string;
+}
+
 export interface FeedbackSuggestion {
   original: string;
   suggested: string;

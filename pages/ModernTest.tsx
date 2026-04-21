@@ -10,13 +10,15 @@ export const ModernTest: React.FC<ModernTestProps> = ({ type, onBack }) => {
   const [currentSection, setCurrentSection] = useState(1);
   const [timeLeft, setTimeLeft] = useState(type === 'listening' ? 1800 : 3600); // 30m or 60m
   const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [isFinished, setIsFinished] = useState(false);
 
   useEffect(() => {
+    if (isFinished) return;
     const timer = setInterval(() => {
       setTimeLeft((prev) => (prev > 0 ? prev - 1 : 0));
     }, 1000);
     return () => clearInterval(timer);
-  }, []);
+  }, [isFinished]);
 
   const formatTime = (seconds: number) => {
     const m = Math.floor(seconds / 60);
@@ -27,6 +29,120 @@ export const ModernTest: React.FC<ModernTestProps> = ({ type, onBack }) => {
   const handleAnswerChange = (qId: string, val: string) => {
     setAnswers(prev => ({ ...prev, [qId]: val }));
   };
+
+  const handleSubmit = () => {
+    setIsFinished(true);
+  };
+
+  if (isFinished) {
+    const score = Object.keys(answers).length > 2 ? 6.5 : 5.0; // Simulated
+    return (
+      <div className="flex flex-col min-h-screen bg-slate-50 dark:bg-background-dark animate-in fade-in zoom-in duration-500 overflow-y-auto pb-20">
+        <header className="h-16 flex items-center justify-between px-8 bg-white dark:bg-surface-dark border-b border-gray-200 dark:border-gray-800 shrink-0 sticky top-0 z-50">
+          <div className="flex items-center gap-4">
+            <button onClick={onBack} className="size-10 flex items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+              <span className="material-symbols-outlined">arrow_back</span>
+            </button>
+            <h2 className="font-extrabold text-lg dark:text-white capitalize">Kết quả phân tích {type}</h2>
+          </div>
+        </header>
+
+        <main className="max-w-4xl mx-auto w-full p-8 space-y-8">
+           <div className="bg-white dark:bg-surface-dark rounded-3xl p-10 border border-slate-100 dark:border-slate-800 shadow-xl text-center space-y-6">
+              <div className="size-24 rounded-full bg-primary/10 flex items-center justify-center mx-auto">
+                 <span className="material-symbols-outlined text-4xl text-primary font-bold filled">verified</span>
+              </div>
+              <div>
+                 <h1 className="text-3xl font-extrabold dark:text-white">Hoàn thành bài luyện tập!</h1>
+                 <p className="text-slate-500 dark:text-slate-400 mt-2">Dựa trên các câu trả lời của bạn, đây là phân tích chi tiết.</p>
+              </div>
+              <div className="flex justify-center gap-8 py-6">
+                 <div className="text-center">
+                    <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Estimated Band</p>
+                    <p className="text-5xl font-black text-primary">{score.toFixed(1)}</p>
+                 </div>
+                 <div className="w-[1px] bg-slate-100 dark:bg-slate-800" />
+                 <div className="text-center">
+                    <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Accuracy</p>
+                    <p className="text-5xl font-black text-slate-900 dark:text-white">{Object.keys(answers).length > 2 ? '78%' : '45%'}</p>
+                 </div>
+              </div>
+           </div>
+
+           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="bg-white dark:bg-surface-dark rounded-2xl p-6 border border-red-100 dark:border-red-900/20">
+                 <h3 className="flex items-center gap-2 text-red-600 font-bold mb-4">
+                    <span className="material-symbols-outlined text-sm filled">error</span>
+                    Lỗi thường gặp
+                 </h3>
+                 <ul className="space-y-3">
+                    {[
+                      'Sai chính tả các từ đuôi -tion',
+                      'Nhầm lẫn giữa True và Not Given',
+                      'Bỏ sót thông tin trong bài nghe Part 2'
+                    ].map((err, i) => (
+                      <li key={i} className="text-sm dark:text-gray-300 flex items-start gap-2">
+                        <span className="size-1.5 rounded-full bg-red-400 mt-1.5 shrink-0" />
+                        {err}
+                      </li>
+                    ))}
+                 </ul>
+              </div>
+
+              <div className="bg-white dark:bg-surface-dark rounded-2xl p-6 border border-primary/20">
+                 <h3 className="flex items-center gap-2 text-primary font-bold mb-4">
+                    <span className="material-symbols-outlined text-sm filled">lightbulb</span>
+                    Gợi ý từ Gemini
+                 </h3>
+                 <p className="text-sm dark:text-gray-300 leading-relaxed italic">
+                    "Bạn đang tiến bộ rất nhanh ở phần Reading Section 1. Hãy thử sức với các bài đọc học thuật phức tạp hơn để nâng Band lên 7.0."
+                 </p>
+              </div>
+           </div>
+
+           <div className="space-y-4">
+              <h3 className="text-xl font-extrabold dark:text-white">Chi tiết từng câu</h3>
+              <div className="space-y-3">
+                 {[1,2,3].map((num) => (
+                    <div key={num} className="bg-white dark:bg-[#15171b] p-4 rounded-xl border border-slate-100 dark:border-slate-800 flex justify-between items-center group hover:border-primary transition-colors">
+                       <div className="flex items-center gap-4">
+                          <span className={`size-8 rounded-lg flex items-center justify-center font-bold text-xs ${num === 2 ? 'bg-red-50 text-red-600' : 'bg-green-50 text-green-600'}`}>
+                             {num}
+                          </span>
+                          <div>
+                             <p className="text-sm font-bold dark:text-white">Câu hỏi {num}</p>
+                             <p className="text-[10px] text-slate-400">Đáp án của bạn: <span className={num === 2 ? 'text-red-500' : 'text-green-500'}>{answers[`q${num}`] || answers[`rq${num}`] || 'Bỏ trống'}</span></p>
+                          </div>
+                       </div>
+                       {num === 2 && (
+                         <div className="text-right">
+                            <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Phân tích</p>
+                            <p className="text-xs text-red-500">Bạn đã nhầm lẫn đối tượng được nhắc đến trong đoạn B.</p>
+                         </div>
+                       )}
+                    </div>
+                 ))}
+              </div>
+           </div>
+
+           <div className="flex gap-4 pt-6">
+              <button 
+                onClick={onBack}
+                className="flex-1 py-4 bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold rounded-2xl shadow-xl hover:scale-105 transition-all"
+              >
+                Về kho tài liệu
+              </button>
+              <button 
+                onClick={() => setIsFinished(false)}
+                className="flex-1 py-4 border-2 border-primary text-primary font-bold rounded-2xl hover:bg-primary/5 transition-all"
+              >
+                Làm lại bài này
+              </button>
+           </div>
+        </main>
+      </div>
+    );
+  }
 
   return (
     <div className="flex flex-col h-screen bg-slate-50 dark:bg-background-dark animate-in fade-in duration-500">
@@ -46,7 +162,10 @@ export const ModernTest: React.FC<ModernTestProps> = ({ type, onBack }) => {
             <span className="material-symbols-outlined text-sm filled">timer</span>
             <span>{formatTime(timeLeft)} remaining</span>
           </div>
-          <button className="px-6 py-2 rounded-xl bg-primary text-white font-bold text-sm shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all">
+          <button 
+            onClick={handleSubmit}
+            className="px-6 py-2 rounded-xl bg-primary text-white font-bold text-sm shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all"
+          >
             Finish Test
           </button>
         </div>

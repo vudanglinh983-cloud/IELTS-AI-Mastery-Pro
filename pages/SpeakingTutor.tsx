@@ -9,20 +9,103 @@ export const SpeakingTutor: React.FC<SpeakingTutorProps> = ({ onBack }) => {
   const [isListening, setIsListening] = useState(false);
   const [timer, setTimer] = useState(105); // 01:45
   const [feedbackEnabled, setFeedbackEnabled] = useState(true);
+  const [isFinished, setIsFinished] = useState(false);
 
   useEffect(() => {
+    if (isFinished) return;
     let interval: any;
     if (isListening && timer > 0) {
       interval = setInterval(() => setTimer(t => t - 1), 1000);
     }
     return () => clearInterval(interval);
-  }, [isListening, timer]);
+  }, [isListening, timer, isFinished]);
 
   const formatTime = (seconds: number) => {
     const m = Math.floor(seconds / 60);
     const s = seconds % 60;
     return `${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
   };
+
+  if (isFinished) {
+    return (
+      <div className="flex flex-col min-h-screen bg-slate-50 dark:bg-background-dark animate-in fade-in zoom-in duration-500 overflow-y-auto pb-20">
+        <header className="h-16 flex items-center justify-between px-8 bg-white dark:bg-surface-dark border-b border-gray-200 dark:border-gray-800 sticky top-0 z-50">
+           <button onClick={onBack} className="size-10 flex items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+             <span className="material-symbols-outlined">close</span>
+           </button>
+           <h2 className="font-extrabold text-lg dark:text-white capitalize">Phân tích hội thoại</h2>
+           <div className="w-10" />
+        </header>
+
+        <main className="max-w-4xl mx-auto w-full p-8 space-y-8">
+           <div className="bg-primary rounded-[32px] p-10 text-white shadow-2xl shadow-primary/30 relative overflow-hidden">
+              <div className="absolute top-0 right-0 p-10 opacity-10">
+                 <span className="material-symbols-outlined text-9xl">analytics</span>
+              </div>
+              <div className="relative z-10 flex flex-col md:flex-row justify-between items-center gap-8">
+                 <div className="text-center md:text-left space-y-2">
+                    <h1 className="text-4xl font-black">Band 5.5</h1>
+                    <p className="text-white/70 font-bold uppercase tracking-widest text-xs">Estimated Speaking Level</p>
+                 </div>
+                 <div className="h-20 w-[1px] bg-white/20 hidden md:block" />
+                 <div className="grid grid-cols-2 gap-x-8 gap-y-4">
+                    <div>
+                       <p className="text-[10px] font-bold opacity-60 uppercase mb-1">Fluency</p>
+                       <p className="text-xl font-bold">5.0</p>
+                    </div>
+                    <div>
+                       <p className="text-[10px] font-bold opacity-60 uppercase mb-1">Pronunciation</p>
+                       <p className="text-xl font-bold">6.0</p>
+                    </div>
+                    <div>
+                       <p className="text-[10px] font-bold opacity-60 uppercase mb-1">Grammar</p>
+                       <p className="text-xl font-bold">5.0</p>
+                    </div>
+                    <div>
+                       <p className="text-[10px] font-bold opacity-60 uppercase mb-1">Vocab</p>
+                       <p className="text-xl font-bold">5.5</p>
+                    </div>
+                 </div>
+              </div>
+           </div>
+
+           <div className="bg-white dark:bg-surface-dark rounded-3xl p-8 border border-slate-100 dark:border-slate-800 space-y-6">
+              <h3 className="text-sm font-bold dark:text-white flex items-center gap-2">
+                 <span className="material-symbols-outlined text-primary text-lg filled">psychology</span>
+                 Nhận xét từ Examiner AI
+              </h3>
+              <div className="space-y-4">
+                 <div className="flex gap-4">
+                    <div className="size-8 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center shrink-0">
+                       <span className="material-symbols-outlined text-sm">warning</span>
+                    </div>
+                    <div>
+                       <p className="text-sm font-bold dark:text-white">Lỗi ngắt quãng (Hesitation)</p>
+                       <p className="text-xs text-slate-500 mt-1 leading-relaxed">Bạn có xu hướng ậm ừ (filler words) khá nhiều khi tìm ý tưởng cho Part 2. Hãy thử sử dụng các cụm từ "stalling" chuyên nghiệp hơn như 'That’s an interesting question...'.</p>
+                    </div>
+                 </div>
+                 <div className="flex gap-4">
+                    <div className="size-8 rounded-lg bg-green-100 text-green-600 flex items-center justify-center shrink-0">
+                       <span className="material-symbols-outlined text-sm">trending_up</span>
+                    </div>
+                    <div>
+                       <p className="text-sm font-bold dark:text-white">Điểm sáng: Phát âm</p>
+                       <p className="text-xs text-slate-500 mt-1 leading-relaxed">Âm cuối (ending sounds) của bạn rất rõ ràng, đặc biệt là các âm /s/ và /ed/.</p>
+                    </div>
+                 </div>
+              </div>
+           </div>
+
+           <button 
+             onClick={onBack}
+             className="w-full py-4 bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold rounded-2xl shadow-xl hover:scale-105 transition-all"
+           >
+             Về bảng điều khiển
+           </button>
+        </main>
+      </div>
+    );
+  }
 
   return (
     <div className="flex flex-col h-screen overflow-hidden bg-background-light dark:bg-background-dark animate-in slide-in-from-right duration-500">
@@ -34,7 +117,7 @@ export const SpeakingTutor: React.FC<SpeakingTutorProps> = ({ onBack }) => {
           <h1 className="text-base font-bold dark:text-white">Part 2: Long Turn</h1>
           <span className="text-xs font-medium text-slate-400">IELTS Speaking</span>
         </div>
-        <button onClick={onBack} className="px-3 py-1.5 rounded-full bg-red-50 text-red-600 text-xs font-bold dark:bg-red-900/20 dark:text-red-400">
+        <button onClick={() => setIsFinished(true)} className="px-3 py-1.5 rounded-full bg-red-50 text-red-600 text-xs font-bold dark:bg-red-900/20 dark:text-red-400">
           End
         </button>
       </header>

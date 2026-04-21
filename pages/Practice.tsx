@@ -1,7 +1,9 @@
 
 import React, { useState } from 'react';
-import { PageType } from '../types';
+import { PageType, ReadingLesson } from '../types';
 import { GoogleGenAI } from "@google/genai";
+import { generateSmartReadingLesson } from '../services/readingGenerator';
+import { SmartReadingLesson } from '../components/SmartReadingLesson';
 
 type SkillTab = 'listening' | 'reading' | 'writing' | 'speaking';
 
@@ -10,7 +12,7 @@ interface Material {
   title: string;
   level: string;
   duration: string;
-  type: 'video' | 'pdf' | 'test' | 'article';
+  type: 'video' | 'pdf' | 'test' | 'article' | 'smart';
   tags: string[];
 }
 
@@ -19,27 +21,30 @@ export const Practice: React.FC<{ onNavigate: (page: PageType) => void }> = ({ o
   const [searchQuery, setSearchQuery] = useState('');
   const [aiResults, setAiResults] = useState<any[]>([]);
   const [isSearching, setIsSearching] = useState(false);
+  const [smartLesson, setSmartLesson] = useState<ReadingLesson | null>(null);
+  const [isGenerating, setIsGenerating] = useState(false);
 
   const materials: Record<SkillTab, Material[]> = {
     listening: [
-      { id: 'l1', title: 'Part 1: Common Mistakes in Spelling & Numbers', level: 'Band 5.0+', duration: '15m', type: 'test', tags: ['Basics', 'Part 1'] },
-      { id: 'l2', title: 'Part 3: Academic Discussions - Identifying Opinions', level: 'Band 7.0+', duration: '25m', type: 'video', tags: ['Advanced', 'Opinions'] },
-      { id: 'l3', title: 'Full Listening Mock Test - Cambridge 18', level: 'Mixed', duration: '30m', type: 'test', tags: ['Real Exam'] },
+      { id: 'l1', title: 'Phase 1: Section 1 Numbers & Names', level: 'Band 5.0+', duration: '15m', type: 'test', tags: ['Foundation', 'B1-B2'] },
+      { id: 'l2', title: 'Section 2: Map & Diagram Labeling', level: 'Band 5.5+', duration: '20m', type: 'video', tags: ['Phase 1'] },
+      { id: 'l3', title: 'Intensive Listening Section 1-2', level: 'Band 6.0+', duration: '25m', type: 'test', tags: ['Skill Building'] },
     ],
     reading: [
-      { id: 'r1', title: 'Skimming & Scanning Techniques', level: 'Band 6.0+', duration: '20m', type: 'article', tags: ['Technique'] },
-      { id: 'r2', title: 'True/False/Not Given: Professional Strategies', level: 'Band 6.5+', duration: '15m', type: 'video', tags: ['Logic'] },
-      { id: 'r3', title: 'Reading Passage 3: Philosophy & Science', level: 'Band 7.5+', duration: '20m', type: 'test', tags: ['Hard'] },
+      { id: 'smart-entry', title: 'AI Smart Reading: Daily Topics', level: 'Adaptive', duration: '15-20m', type: 'smart', tags: ['AI Generated', 'New Content'] },
+      { id: 'r1', title: 'Skimming Passages for Main Ideas', level: 'Band 5.5+', duration: '20m', type: 'article', tags: ['Foundation'] },
+      { id: 'r2', title: 'Scanning for Specific Keywords', level: 'Band 5.5+', duration: '15m', type: 'test', tags: ['Phase 1'] },
+      { id: 'r3', title: 'Foundation: 1 Passage/Day Habit', level: 'Band 5.0+', duration: '30m', type: 'test', tags: ['Giai đoạn 1'] },
     ],
     writing: [
-      { id: 'w1', title: 'Task 1: Describing Complex Graphs', level: 'Band 7.0+', duration: '20m', type: 'pdf', tags: ['Academic'] },
-      { id: 'w2', title: 'Task 2: How to Structure an Opinion Essay', level: 'Band 6.0+', duration: '15m', type: 'article', tags: ['Structure'] },
-      { id: 'w3', title: 'Sample Band 8.5 Essays Collection', level: 'Band 8.0+', duration: '40m', type: 'pdf', tags: ['Model Answer'] },
+      { id: 'w0', title: 'Task 2: The Perfect Introduction', level: 'Band 5.0+', duration: '15m', type: 'article', tags: ['Structure'] },
+      { id: 'w1', title: 'Task 2: Body Paragraph PEE Model', level: 'Band 6.0+', duration: '20m', type: 'pdf', tags: ['Phase 1'] },
+      { id: 'w2', title: 'Task 2: Conclusion Strategies', level: 'Band 5.5+', duration: '15m', type: 'article', tags: ['Foundation'] },
     ],
     speaking: [
-      { id: 's1', title: 'Part 1: Topics about Hobbies & Routine', level: 'Band 5.5+', duration: '10m', type: 'test', tags: ['Fluency'] },
-      { id: 's2', title: 'Part 2: Idiomatic Expressions for Band 7.0+', level: 'Band 7.0+', duration: '20m', type: 'video', tags: ['Vocabulary'] },
-      { id: 's3', title: 'Full Mock Interview with AI Examiner', level: 'Custom', duration: '15m', type: 'test', tags: ['Live AI'] },
+      { id: 's0', title: 'Part 1: Hobbies & Personal Interests', level: 'Band 5.0+', duration: '15m', type: 'video', tags: ['Foundation'] },
+      { id: 's1', title: 'Natural Fillers for Fluency', level: 'Band 5.5+', duration: '12m', type: 'test', tags: ['Phase 1'] },
+      { id: 's2', title: 'Part 1: Common Mistakes for 5.5', level: 'Band 5.0+', duration: '10m', type: 'video', tags: ['Correction'] },
     ]
   };
 
@@ -47,7 +52,7 @@ export const Practice: React.FC<{ onNavigate: (page: PageType) => void }> = ({ o
     if (!searchQuery) return;
     setIsSearching(true);
     try {
-      const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+      const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
       const response = await ai.models.generateContent({
         model: "gemini-3-flash-preview",
         contents: `Find the most reputable and latest IELTS ${activeTab} study materials, topics or mock tests for 2024-2025. Query: ${searchQuery}`,
@@ -64,6 +69,38 @@ export const Practice: React.FC<{ onNavigate: (page: PageType) => void }> = ({ o
       setIsSearching(false);
     }
   };
+
+  const startSmartReading = async () => {
+    setIsGenerating(true);
+    try {
+      const lesson = await generateSmartReadingLesson('B2');
+      setSmartLesson(lesson);
+    } catch (error) {
+      console.error("Failed to generate smart lesson", error);
+    } finally {
+      setIsGenerating(false);
+    }
+  };
+
+  if (smartLesson) {
+    return (
+      <div className="py-10 max-w-6xl mx-auto px-4">
+        <button 
+          onClick={() => setSmartLesson(null)}
+          className="mb-6 flex items-center gap-2 text-slate-500 hover:text-primary transition-colors font-bold text-sm"
+        >
+          <span className="material-symbols-outlined text-lg">arrow_back</span>
+          Quay lại kho tài liệu
+        </button>
+        <SmartReadingLesson 
+          lesson={smartLesson} 
+          onComplete={(score) => {
+            console.log("Completed with score:", score);
+          }} 
+        />
+      </div>
+    );
+  }
 
   return (
     <div className="py-10 space-y-8 animate-in fade-in duration-500 max-w-6xl mx-auto px-4">
@@ -155,10 +192,11 @@ export const Practice: React.FC<{ onNavigate: (page: PageType) => void }> = ({ o
                 <div className={`size-12 rounded-2xl flex items-center justify-center transition-transform group-hover:rotate-6 ${
                   m.type === 'test' ? 'bg-red-50 text-red-600' :
                   m.type === 'video' ? 'bg-blue-50 text-blue-600' :
-                  m.type === 'pdf' ? 'bg-orange-50 text-orange-600' : 'bg-green-50 text-green-600'
+                  m.type === 'pdf' ? 'bg-orange-50 text-orange-600' : 
+                  m.type === 'smart' ? 'bg-primary/10 text-primary' : 'bg-green-50 text-green-600'
                 }`}>
                   <span className="material-symbols-outlined filled">
-                    {m.type === 'test' ? 'quiz' : m.type === 'video' ? 'play_circle' : m.type === 'pdf' ? 'picture_as_pdf' : 'description'}
+                    {m.type === 'test' ? 'quiz' : m.type === 'video' ? 'play_circle' : m.type === 'pdf' ? 'picture_as_pdf' : m.type === 'smart' ? 'auto_awesome' : 'description'}
                   </span>
                 </div>
                 <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">{m.duration}</span>
@@ -173,15 +211,17 @@ export const Practice: React.FC<{ onNavigate: (page: PageType) => void }> = ({ o
             </div>
             
             <button 
+              disabled={m.type === 'smart' && isGenerating}
               onClick={() => {
-                if (activeTab === 'speaking') onNavigate(PageType.SPEAKING_TUTOR);
+                if (m.type === 'smart') startSmartReading();
+                else if (activeTab === 'speaking') onNavigate(PageType.SPEAKING_TUTOR);
                 else if (activeTab === 'writing') onNavigate(PageType.WRITING_FEEDBACK);
                 else if (activeTab === 'listening') onNavigate(PageType.LISTENING_TEST);
                 else if (activeTab === 'reading') onNavigate(PageType.READING_TEST);
               }}
-              className="w-full py-3 rounded-2xl bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-sm hover:bg-primary hover:text-white transition-all flex items-center justify-center gap-2"
+              className="w-full py-3 rounded-2xl bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-sm hover:bg-primary hover:text-white transition-all flex items-center justify-center gap-2 group-disabled:opacity-50"
             >
-              Bắt đầu học
+              {m.type === 'smart' && isGenerating ? 'Đang tạo bài...' : 'Bắt đầu học'}
               <span className="material-symbols-outlined text-lg">arrow_forward</span>
             </button>
           </div>

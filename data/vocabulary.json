@@ -1,0 +1,152 @@
+[
+  {
+    "word": "impact",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "ảnh hưởng",
+    "example": "The policy had a big impact",
+    "source": "cefr,oxford",
+    "is_academic": false,
+    "frequency": 1,
+    "collocations": [
+      "impact in society",
+      "impact development"
+    ],
+    "topic": "general"
+  },
+  {
+    "word": "develop",
+    "level": "B2",
+    "pos": "verb",
+    "meaning": "phát triển",
+    "example": "We need to develop new skills",
+    "source": "cefr,oxford",
+    "is_academic": false,
+    "frequency": 1,
+    "collocations": [
+      "develop in society",
+      "develop development"
+    ],
+    "topic": "general"
+  },
+  {
+    "word": "pollution",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "ô nhiễm",
+    "example": "Air pollution is a major issue",
+    "source": "cefr,oxford",
+    "is_academic": false,
+    "frequency": 1,
+    "collocations": [
+      "pollution in society",
+      "pollution development"
+    ],
+    "topic": "environment"
+  },
+  {
+    "word": "analyze",
+    "level": "B2-C1",
+    "pos": "verb",
+    "meaning": "phân tích",
+    "example": "We need to analyze the data",
+    "source": "cefr,oxford,awl",
+    "is_academic": true,
+    "frequency": 1,
+    "collocations": [
+      "analyze in society",
+      "analyze development"
+    ],
+    "topic": "general"
+  },
+  {
+    "word": "climate",
+    "level": "B1",
+    "pos": "noun",
+    "meaning": "khí hậu",
+    "example": "The climate is changing rapidly",
+    "source": "cefr,oxford",
+    "is_academic": false,
+    "frequency": 1,
+    "collocations": [
+      "climate in society",
+      "climate development"
+    ],
+    "topic": "environment"
+  },
+  {
+    "word": "strategy",
+    "level": "B2",
+    "pos": "noun",
+    "meaning": "chiến lược",
+    "example": "We need a long-term strategy",
+    "source": "cefr,oxford",
+    "is_academic": false,
+    "frequency": 1,
+    "collocations": [
+      "strategy in society",
+      "strategy development"
+    ],
+    "topic": "general"
+  },
+  {
+    "word": "significant",
+    "level": "B2-C1",
+    "pos": "adj",
+    "meaning": "đáng kể",
+    "example": "There was a significant change",
+    "source": "cefr,oxford,awl",
+    "is_academic": true,
+    "frequency": 1,
+    "collocations": [
+      "significant in society",
+      "significant development"
+    ],
+    "topic": "general"
+  },
+  {
+    "word": "consistent",
+    "level": "B2-C1",
+    "pos": "adj",
+    "meaning": "nhất quán",
+    "example": "His performance is very consistent",
+    "source": "cefr,oxford,awl",
+    "is_academic": true,
+    "frequency": 1,
+    "collocations": [
+      "consistent in society",
+      "consistent development"
+    ],
+    "topic": "general"
+  },
+  {
+    "word": "fluctuate",
+    "level": "B2-C1",
+    "pos": "verb",
+    "meaning": "",
+    "example": "",
+    "source": "cefr,awl",
+    "is_academic": true,
+    "frequency": 1,
+    "collocations": [
+      "fluctuate in society",
+      "fluctuate development"
+    ],
+    "topic": "general"
+  },
+  {
+    "word": "establish",
+    "level": "B2-C1",
+    "pos": "verb",
+    "meaning": "thiết lập",
+    "example": "They want to establish a new company",
+    "source": "cefr,oxford,awl",
+    "is_academic": true,
+    "frequency": 1,
+    "collocations": [
+      "establish in society",
+      "establish development"
+    ],
+    "topic": "general"
+  }
+]

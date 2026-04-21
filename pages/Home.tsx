@@ -1,6 +1,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { PageType, SkillProgress } from '../types';
+import vocabData from '../data/vocabulary.json';
 
 interface HomeProps {
   onNavigate: (page: PageType) => void;
@@ -9,12 +10,17 @@ interface HomeProps {
 export const Home: React.FC<HomeProps> = ({ onNavigate }) => {
   const [isOffline, setIsOffline] = useState(!navigator.onLine);
   const [savedDraft, setSavedDraft] = useState<string | null>(null);
+  const [dailyVocab, setDailyVocab] = useState<any[]>([]);
 
   useEffect(() => {
     const handleOnline = () => setIsOffline(false);
     const handleOffline = () => setIsOffline(true);
     window.addEventListener('online', handleOnline);
     window.addEventListener('offline', handleOffline);
+
+    // Pick 5 random words for today
+    const shuffled = [...vocabData].sort(() => 0.5 - Math.random());
+    setDailyVocab(shuffled.slice(0, 5));
 
     // Check for auto-saved writing drafts
     const draft = localStorage.getItem('ielts_writing_draft');
@@ -27,10 +33,10 @@ export const Home: React.FC<HomeProps> = ({ onNavigate }) => {
   }, []);
 
   const skills: SkillProgress[] = [
-    { skill: 'Listening', band: 6.5, change: '+0.5', progress: 70, color: 'bg-blue-500', icon: 'headphones' },
-    { skill: 'Reading', band: 5.5, progress: 45, color: 'bg-orange-500', icon: 'menu_book' },
-    { skill: 'Writing', band: 7.0, change: '+0.5', progress: 80, color: 'bg-purple-500', icon: 'edit_note' },
-    { skill: 'Speaking', band: 5.0, progress: 30, color: 'bg-primary', icon: 'mic' },
+    { skill: 'Listening', band: 5.5, change: '+0.5', progress: 50, color: 'bg-blue-500', icon: 'headphones' },
+    { skill: 'Reading', band: 5.5, progress: 50, color: 'bg-orange-500', icon: 'menu_book' },
+    { skill: 'Writing', band: 5.0, change: '+0.5', progress: 40, color: 'bg-purple-500', icon: 'edit_note' },
+    { skill: 'Speaking', band: 5.0, progress: 40, color: 'bg-primary', icon: 'mic' },
   ];
 
   return (
@@ -48,12 +54,46 @@ export const Home: React.FC<HomeProps> = ({ onNavigate }) => {
         <div className="flex-1 space-y-8">
           <header>
             <h1 className="text-4xl font-extrabold tracking-tight dark:text-white">
-              Chào buổi sáng, <span className="text-primary">Alex!</span>
+              Chào buổi sáng, <span className="text-primary italic underline decoration-accent-gold/40">Alex!</span>
             </h1>
             <p className="text-slate-500 dark:text-gray-400 mt-2 font-medium">
-              Bạn chỉ còn 14 ngày cho kỳ thi IELTS. {isOffline ? 'Chế độ ngoại tuyến đang bật - bạn vẫn có thể luyện tập các nội dung đã tải.' : 'Hãy tập trung vào kỹ năng Speaking hôm nay.'}
+              {isOffline ? 'Chế độ ngoại tuyến đang bật - bạn vẫn có thể luyện tập các nội dung đã tải.' : 'Hãy tập trung vào kỹ năng Speaking hôm nay.'}
             </p>
           </header>
+
+          {/* Daily Vocabulary Section */}
+          <div className="bg-white dark:bg-surface-dark rounded-[32px] p-8 shadow-sm border border-slate-100 dark:border-slate-800 relative overflow-hidden group">
+            <div className="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity pointer-events-none">
+              <span className="material-symbols-outlined text-8xl">translate</span>
+            </div>
+            <div className="flex items-center justify-between mb-6">
+              <div>
+                <h2 className="text-xl font-black dark:text-white flex items-center gap-2">
+                  <span className="material-symbols-outlined text-primary filled">menu_book</span>
+                  Vocabulary Hàng Ngày
+                </h2>
+                <p className="text-xs font-bold text-slate-400 uppercase tracking-widest mt-1">Phòng lab từ vựng (5 từ/ngày)</p>
+              </div>
+              <span className="px-3 py-1 bg-accent-gold/20 text-orange-700 text-[10px] font-bold rounded-full">Dành riêng cho Band 5.5+</span>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-5 gap-3">
+              {dailyVocab.map((v, i) => (
+                <div key={i} className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800 flex flex-col justify-between hover:border-primary transition-all cursor-pointer group/card">
+                  <div>
+                    <div className="flex justify-between items-start mb-2">
+                      <span className="text-xs font-black dark:text-white group-hover/card:text-primary transition-colors">{v.word}</span>
+                      {v.is_academic && (
+                        <span className="text-[8px] font-bold bg-primary/20 text-primary px-1 rounded">AWL</span>
+                      )}
+                    </div>
+                    <p className="text-[10px] text-primary font-bold">{v.level} • {v.pos}</p>
+                  </div>
+                  <p className="text-[10px] text-slate-500 mt-2 line-clamp-1 italic group-hover/card:line-clamp-none transition-all">{v.meaning}</p>
+                </div>
+              ))}
+            </div>
+          </div>
 
           {/* Auto-save & Review Section */}
           {(savedDraft || isOffline) && (
@@ -186,9 +226,9 @@ export const Home: React.FC<HomeProps> = ({ onNavigate }) => {
              <h3 className="text-sm font-extrabold uppercase tracking-widest text-slate-400 mb-4">Lịch học hôm nay</h3>
              <div className="space-y-4">
                {[
-                 { time: '09:00', title: 'Listening Drill', type: 'Listening', done: true, page: PageType.LISTENING_TEST },
-                 { time: '14:00', title: 'Reading Test 4', type: 'Reading', done: false, page: PageType.READING_TEST },
-                 { time: '20:00', title: 'Mock Speaking', type: 'Speaking', done: false, page: PageType.SPEAKING_TUTOR },
+                 { time: 'Phiên 1 (40\')', title: 'Vocab + Nghe/Đọc', type: 'Core', done: true, page: PageType.PRACTICE },
+                 { time: 'Phiên 2 (40\')', title: 'Nói/Viết + Sửa lỗi', type: 'Production', done: false, page: PageType.SPEAKING_TUTOR },
+                 { time: 'Hàng ngày', title: '5-8 Từ vựng mới', type: 'Vocabulary', done: false, page: PageType.PRACTICE },
                ].map((item, i) => (
                  <div key={i} className="flex gap-4 group cursor-pointer" onClick={() => onNavigate(item.page)}>
                     <div className="flex flex-col items-center">

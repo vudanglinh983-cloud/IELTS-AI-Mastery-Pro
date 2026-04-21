@@ -49,12 +49,12 @@ export const Analytics: React.FC = () => {
               <span className="inline-flex items-center gap-1 rounded-md bg-green-500/10 px-2 py-1 text-xs font-bold text-green-600">+0.5</span>
            </div>
            <div className="flex items-baseline gap-2">
-              <span className="text-5xl font-extrabold dark:text-white tracking-tighter">7.5</span>
+              <span className="text-5xl font-extrabold dark:text-white tracking-tighter">5.5</span>
               <span className="text-slate-400 text-lg font-medium">/ 9.0</span>
            </div>
            <div className="space-y-1">
               <div className="h-2 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
-                <div className="h-full bg-primary w-[83%]" />
+                <div className="h-full bg-primary w-[61%]" />
               </div>
               <div className="flex justify-between text-[10px] font-bold text-slate-400">
                 <span>BASIC</span>

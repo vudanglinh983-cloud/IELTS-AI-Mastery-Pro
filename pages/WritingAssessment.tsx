@@ -9,6 +9,7 @@ export const WritingAssessment: React.FC<WritingAssessmentProps> = ({ onBack }) 
   const [essay, setEssay] = useState('');
   const [isSaving, setIsSaving] = useState(false);
   const [lastSaved, setLastSaved] = useState<string | null>(null);
+  const [isReviewing, setIsReviewing] = useState(false);
 
   // Load saved draft on mount
   useEffect(() => {
@@ -21,7 +22,7 @@ export const WritingAssessment: React.FC<WritingAssessmentProps> = ({ onBack }) 
 
   // Auto-save essay draft
   useEffect(() => {
-    if (essay.length < 2) return;
+    if (essay.length < 2 || isReviewing) return;
     
     setIsSaving(true);
     const timeout = setTimeout(() => {
@@ -31,7 +32,87 @@ export const WritingAssessment: React.FC<WritingAssessmentProps> = ({ onBack }) 
     }, 1500);
 
     return () => clearTimeout(timeout);
-  }, [essay]);
+  }, [essay, isReviewing]);
+
+  if (isReviewing) {
+    return (
+      <div className="flex flex-col min-h-screen bg-slate-50 dark:bg-background-dark animate-in fade-in slide-in-from-bottom-8 duration-500 overflow-y-auto pb-20">
+        <header className="h-16 flex items-center justify-between px-8 bg-white dark:bg-surface-dark border-b border-gray-200 dark:border-gray-800 sticky top-0 z-50">
+           <div className="flex items-center gap-4">
+              <button onClick={() => setIsReviewing(false)} className="size-10 flex items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                <span className="material-symbols-outlined">edit</span>
+              </button>
+              <h2 className="font-extrabold text-lg dark:text-white">Phân tích bài viết chi tiết</h2>
+           </div>
+           <button onClick={onBack} className="px-6 py-2 rounded-xl bg-primary text-white font-bold text-sm shadow-lg shadow-primary/20">Xong</button>
+        </header>
+
+        <main className="max-w-5xl mx-auto w-full p-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
+           <div className="lg:col-span-2 space-y-8">
+              <section className="bg-white dark:bg-surface-dark rounded-3xl p-8 border border-slate-100 dark:border-slate-800 shadow-sm">
+                 <h3 className="text-xs font-extrabold text-slate-400 uppercase tracking-widest mb-6">Your Essay</h3>
+                 <div className="prose dark:prose-invert max-w-none text-lg leading-loose dark:text-slate-300 font-medium">
+                    {essay.split('\n').map((para, i) => (
+                      <p key={i} className="mb-4">
+                         {para.split(' ').map((word, j) => {
+                           // Mock highlight for some words
+                           const highlight = word.toLowerCase().includes('believe') || word.toLowerCase().includes('increase');
+                           return (
+                             <span key={j} className={highlight ? 'bg-orange-100 dark:bg-orange-900/30 border-b-2 border-orange-400 px-0.5' : ''}>
+                               {word}{' '}
+                             </span>
+                           );
+                         })}
+                      </p>
+                    ))}
+                 </div>
+              </section>
+           </div>
+
+           <div className="space-y-6">
+              <div className="bg-primary rounded-3xl p-6 text-white shadow-xl shadow-primary/20">
+                 <p className="text-[10px] font-bold uppercase tracking-widest opacity-60 mb-2">Estimated Overal Band</p>
+                 <div className="flex items-baseline gap-2">
+                    <span className="text-5xl font-black">6.0</span>
+                    <span className="text-white/60 text-lg">/ 9.0</span>
+                 </div>
+                 <div className="mt-6 space-y-3">
+                    {[
+                      { label: 'Task Response', score: 6.0 },
+                      { label: 'Coherence', score: 5.5 },
+                      { label: 'Lexical Resource', score: 6.5 },
+                      { label: 'Grammar', score: 6.0 },
+                    ].map(m => (
+                      <div key={m.label} className="bg-white/10 rounded-xl p-3 flex justify-between items-center">
+                         <span className="text-xs font-bold">{m.label}</span>
+                         <span className="text-sm font-black">{m.score.toFixed(1)}</span>
+                      </div>
+                    ))}
+                 </div>
+              </div>
+
+              <div className="bg-white dark:bg-surface-dark rounded-3xl p-6 border border-slate-100 dark:border-slate-800 space-y-4">
+                 <h3 className="text-sm font-bold dark:text-white flex items-center gap-2">
+                    <span className="material-symbols-outlined text-primary text-lg filled">auto_awesome</span>
+                    Chi tiết sửa lỗi
+                 </h3>
+                 <div className="space-y-4">
+                    <div className="p-3 bg-red-50 dark:bg-red-900/10 rounded-xl border border-red-100 dark:border-red-900/20">
+                       <p className="text-[10px] font-bold text-red-600 uppercase mb-1">Grammar Error</p>
+                       <p className="text-sm dark:text-slate-200">"Many people <strong>believes</strong>" → <strong>believe</strong></p>
+                       <p className="text-[10px] text-slate-500 mt-1 italic">Subject-verb agreement error.</p>
+                    </div>
+                    <div className="p-3 bg-primary/5 rounded-xl border border-primary/10">
+                       <p className="text-[10px] font-bold text-primary uppercase mb-1">Vocabulary Upgrade</p>
+                       <p className="text-sm dark:text-slate-200">"A lot of problems" → <strong>Numerous challenges</strong></p>
+                    </div>
+                 </div>
+              </div>
+           </div>
+        </main>
+      </div>
+    );
+  }
   
   return (
     <div className="flex flex-col h-screen bg-slate-50 dark:bg-background-dark animate-in fade-in duration-500">
@@ -50,7 +131,12 @@ export const WritingAssessment: React.FC<WritingAssessmentProps> = ({ onBack }) 
               <span className="material-symbols-outlined text-sm">timer</span>
               <span>34:20 còn lại</span>
            </div>
-           <button className="px-6 py-2 rounded-xl bg-primary text-white font-bold text-sm shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all">Submit for Review</button>
+           <button 
+             onClick={() => setIsReviewing(true)}
+             className="px-6 py-2 rounded-xl bg-primary text-white font-bold text-sm shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all"
+           >
+             Submit for Review
+           </button>
         </div>
       </header>
 

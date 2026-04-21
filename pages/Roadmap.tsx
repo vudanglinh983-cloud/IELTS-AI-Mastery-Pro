@@ -35,86 +35,111 @@ export const Roadmap: React.FC = () => {
         <div className="flex items-center gap-2 text-sm">
           <span className="material-symbols-outlined text-accent-gold text-lg filled">bolt</span>
           <p className="font-medium text-slate-700 dark:text-gray-200">
-            Target Band 7.0 in <span className="text-primary font-bold">3 months</span>
+            Target Band <span className="text-primary font-bold">6.5 - 7.0</span> in <span className="text-primary font-bold">6 months</span>
           </p>
         </div>
       </div>
 
       {/* Timeline */}
-      <div className="relative px-2">
+      <div className="relative px-2 pb-10">
         <div className="absolute left-[29px] top-4 bottom-0 w-[2px] bg-slate-200 dark:bg-slate-800" />
         
-        <div className="space-y-10">
-          {/* Node 1: Completed */}
-          <div className="relative flex gap-6">
-            <div className="size-8 rounded-full bg-primary flex items-center justify-center shadow-lg shadow-primary/30 z-10 border-4 border-background-light dark:border-background-dark">
-              <span className="material-symbols-outlined text-white text-[18px] font-bold">check</span>
-            </div>
-            <div className="flex-1 opacity-60">
-              <div className="bg-white dark:bg-surface-dark p-4 rounded-xl border border-slate-100 dark:border-slate-800">
-                <div className="flex justify-between items-start mb-1">
-                  <span className="text-[10px] font-bold text-primary uppercase bg-primary/10 px-2 py-0.5 rounded-full">Completed</span>
-                  <span className="text-xs text-slate-400">Oct 01</span>
-                </div>
-                <h3 className="text-base font-bold dark:text-white">Diagnostic Test</h3>
-                <p className="text-sm text-slate-500">Result: Band 6.0 (Foundation required)</p>
-              </div>
-            </div>
-          </div>
-
-          {/* Node 2: Current Focus */}
+        <div className="space-y-12">
+          {/* Phase 1: Foundation */}
           <div className="relative flex gap-6">
             <div className="size-8 rounded-full bg-background-light dark:bg-background-dark border-4 border-primary flex items-center justify-center z-10 shadow-[0_0_15px_rgba(13,92,99,0.3)]">
-              <span className="material-symbols-outlined text-primary text-[20px] filled">menu_book</span>
+              <span className="material-symbols-outlined text-primary text-[20px] filled">school</span>
             </div>
             <div className="flex-1">
-              <div className="bg-white dark:bg-surface-dark rounded-xl border-2 border-primary/20 shadow-xl overflow-hidden">
-                <div 
-                  className="h-24 bg-cover bg-center flex items-end p-4 bg-gradient-to-t from-black/80"
-                  style={{ backgroundImage: `url('https://picsum.photos/seed/foundation/400/200')` }}
-                >
+              <div className="bg-white dark:bg-surface-dark rounded-2xl border-2 border-primary/20 shadow-xl overflow-hidden">
+                <div className="bg-primary/5 p-4 border-b border-primary/10 flex justify-between items-center">
                   <div>
-                    <h4 className="text-white font-bold text-lg leading-tight">Phase 1: Foundation</h4>
-                    <p className="text-gray-300 text-[10px] font-medium uppercase tracking-wider">Weeks 1-2 • Vocab & Listening</p>
+                    <h4 className="text-primary font-black text-lg">GIAI ĐOẠN 1: FOUNDATION</h4>
+                    <p className="text-slate-500 text-[10px] font-bold uppercase tracking-widest">Tuần 1 - 4 • Xây nền B1→B2</p>
                   </div>
+                  <span className="px-2 py-1 bg-primary text-white text-[10px] font-bold rounded-lg">LIVE</span>
                 </div>
-                <div className="p-4 space-y-3">
-                   <div className="flex items-start gap-3">
-                      <div className="size-4 mt-1 rounded border border-slate-300 flex items-center justify-center shrink-0">
-                         <div className="size-2 bg-primary/20 rounded-sm" />
+                <div className="p-4 space-y-4">
+                   <div className="grid grid-cols-2 gap-3">
+                      <div className="bg-slate-50 dark:bg-slate-900/50 p-3 rounded-xl border border-slate-100 dark:border-slate-800">
+                         <p className="text-[10px] font-bold text-slate-400 uppercase mb-1">Listening</p>
+                         <p className="text-xs font-medium dark:text-slate-200">Section 1-2 + Transcript</p>
                       </div>
-                      <span className="text-sm text-slate-600 dark:text-slate-300 leading-tight">High-frequency Vocabulary Expansion (500 words)</span>
-                   </div>
-                   <div className="flex items-start gap-3">
-                      <div className="size-4 mt-1 rounded border border-slate-300 flex items-center justify-center shrink-0">
-                         <div className="size-2 bg-primary/20 rounded-sm" />
+                      <div className="bg-slate-50 dark:bg-slate-900/50 p-3 rounded-xl border border-slate-100 dark:border-slate-800">
+                         <p className="text-[10px] font-bold text-slate-400 uppercase mb-1">Reading</p>
+                         <p className="text-xs font-medium dark:text-slate-200">Skimming & Scanning</p>
                       </div>
-                      <span className="text-sm text-slate-600 dark:text-slate-300 leading-tight">Listening Part 1: Drill numbers & spelling</span>
                    </div>
-                   <div className="pt-3 border-t border-slate-100 dark:border-slate-800 flex justify-between items-center">
-                      <span className="text-[10px] font-bold text-slate-400">24% Complete</span>
-                      <button className="text-primary text-xs font-bold flex items-center gap-1">
-                        Resume <span className="material-symbols-outlined text-sm">arrow_forward</span>
-                      </button>
+                   <div className="space-y-2">
+                      <div className="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+                         <span className="material-symbols-outlined text-primary text-lg">check_circle</span>
+                         <span>Cấu trúc Writing Task 2</span>
+                      </div>
+                      <div className="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+                         <span className="material-symbols-outlined text-primary text-lg">check_circle</span>
+                         <span>Speaking Part 1 cơ bản</span>
+                      </div>
+                   </div>
+                   <div className="pt-4 border-t border-slate-100 dark:border-slate-800">
+                      <div className="flex justify-between items-center text-[10px] font-bold text-slate-400 mb-2">
+                        <span>Tiến độ giai đoạn</span>
+                        <span>15%</span>
+                      </div>
+                      <div className="h-1.5 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                        <div className="h-full bg-primary w-[15%]" />
+                      </div>
                    </div>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Node 3: Future */}
-          <div className="relative flex gap-6 opacity-40">
+          {/* Phase 2: Skill Building */}
+          <div className="relative flex gap-6 opacity-60">
             <div className="size-8 rounded-full bg-slate-200 dark:bg-slate-800 border-4 border-slate-100 dark:border-slate-900 flex items-center justify-center z-10">
-              <span className="material-symbols-outlined text-slate-400 text-[18px]">lock</span>
+              <span className="material-symbols-outlined text-slate-400 text-[18px]">construction</span>
             </div>
             <div className="flex-1">
-              <div className="bg-white dark:bg-surface-dark p-4 rounded-xl border border-slate-100 dark:border-slate-800">
-                <h4 className="text-base font-bold dark:text-white">Phase 2: Deep Dive</h4>
-                <p className="text-xs text-slate-500 uppercase tracking-widest mt-1">Weeks 3-4</p>
-                <div className="mt-2 flex gap-2">
-                   <span className="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-900 text-[10px] font-bold text-slate-500">Writing Task 2</span>
-                   <span className="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-900 text-[10px] font-bold text-slate-500">Speaking Fluency</span>
+              <div className="bg-white dark:bg-surface-dark p-5 rounded-2xl border border-slate-100 dark:border-slate-800">
+                <div className="flex justify-between items-start mb-3">
+                   <div>
+                      <h4 className="text-base font-bold dark:text-white uppercase">GIAI ĐOẠN 2: SKILL BUILDING</h4>
+                      <p className="text-[10px] font-bold text-slate-400">Tuần 5 - 12 • Target Band 5.5-6.0</p>
+                   </div>
+                   <span className="material-symbols-outlined text-slate-300 text-xl">lock</span>
                 </div>
+                <ul className="space-y-2">
+                   <li className="text-xs text-slate-500 flex items-center gap-2">
+                      <span className="size-1 bg-slate-300 rounded-full" />
+                      Full Section 1-4 & TFNG/Headings
+                   </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          {/* Phase 3: Intensive */}
+          <div className="relative flex gap-6 opacity-40">
+            <div className="size-8 rounded-full bg-slate-200 dark:bg-slate-800 border-4 border-slate-100 dark:border-slate-900 flex items-center justify-center z-10">
+              <span className="material-symbols-outlined text-slate-400 text-[18px]">bolt</span>
+            </div>
+            <div className="flex-1">
+              <div className="bg-white dark:bg-surface-dark p-5 rounded-2xl border border-slate-100 dark:border-slate-800">
+                <h4 className="text-base font-bold dark:text-white uppercase">GIAI ĐOẠN 3: INTENSIVE</h4>
+                <p className="text-[10px] font-bold text-slate-400">Tuần 13 - 20 • Target Band 6.0-6.5</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Phase 4: Exam Mode */}
+          <div className="relative flex gap-6 opacity-40">
+            <div className="size-8 rounded-full bg-slate-200 dark:bg-slate-800 border-4 border-slate-100 dark:border-slate-900 flex items-center justify-center z-10">
+              <span className="material-symbols-outlined text-slate-400 text-[18px]">military_tech</span>
+            </div>
+            <div className="flex-1">
+              <div className="bg-white dark:bg-surface-dark p-5 rounded-2xl border border-slate-100 dark:border-slate-800">
+                <h4 className="text-base font-bold dark:text-white uppercase">GIAI ĐOẠN 4: EXAM MODE</h4>
+                <p className="text-[10px] font-bold text-slate-400">Tuần 21 - 24 • Target Band 6.5-7.0</p>
               </div>
             </div>
           </div>
