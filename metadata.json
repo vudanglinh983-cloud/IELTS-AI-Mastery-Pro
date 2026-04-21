@@ -1,0 +1,9 @@
+{
+  "name": "IELTS AI Mastery Pro",
+  "description": "Nền tảng học IELTS Desktop toàn diện tích hợp Gemini AI cho phản hồi thời gian thực, mô phỏng phòng thi và lộ trình học cá nhân hóa theo phương pháp sư phạm hiện đại.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": []
+}
