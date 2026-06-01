@@ -9,6 +9,7 @@ import { Sidebar } from './components/Sidebar';
 import { SpeakingTutor } from './pages/SpeakingTutor';
 import { WritingAssessment } from './pages/WritingAssessment';
 import { ModernTest } from './pages/ModernTest';
+import { Vocabulary } from './pages/Vocabulary';
 import { PageType } from './types';
 
 const App: React.FC = () => {
@@ -34,6 +35,8 @@ const App: React.FC = () => {
         return <ModernTest type="listening" onBack={() => setCurrentPage(PageType.PRACTICE)} />;
       case PageType.READING_TEST:
         return <ModernTest type="reading" onBack={() => setCurrentPage(PageType.PRACTICE)} />;
+      case PageType.VOCABULARY:
+        return <Vocabulary />;
       default:
         return <Home onNavigate={setCurrentPage} />;
     }

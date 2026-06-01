@@ -1,7 +1,6 @@
 
 import React, { useState } from 'react';
 import { PageType, ReadingLesson } from '../types';
-import { GoogleGenAI } from "@google/genai";
 import { generateSmartReadingLesson } from '../services/readingGenerator';
 import { SmartReadingLesson } from '../components/SmartReadingLesson';
 
@@ -52,17 +51,18 @@ export const Practice: React.FC<{ onNavigate: (page: PageType) => void }> = ({ o
     if (!searchQuery) return;
     setIsSearching(true);
     try {
-      const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
-      const response = await ai.models.generateContent({
-        model: "gemini-3-flash-preview",
-        contents: `Find the most reputable and latest IELTS ${activeTab} study materials, topics or mock tests for 2024-2025. Query: ${searchQuery}`,
-        config: {
-          tools: [{ googleSearch: {} }],
+      const response = await fetch('/api/ai-search', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
         },
+        body: JSON.stringify({ activeTab, searchQuery })
       });
-      
-      const chunks = response.candidates?.[0]?.groundingMetadata?.groundingChunks || [];
-      setAiResults(chunks);
+      if (!response.ok) {
+        throw new Error('Search request failed: ' + response.statusText);
+      }
+      const data = await response.json();
+      setAiResults(data.chunks || []);
     } catch (error) {
       console.error("Search failed", error);
     } finally {

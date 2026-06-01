@@ -1,152 +1,3152 @@
 [
   {
-    "word": "impact",
-    "level": "B2",
-    "pos": "noun",
-    "meaning": "ảnh hưởng",
-    "example": "The policy had a big impact",
-    "source": "cefr,oxford",
-    "is_academic": false,
-    "frequency": 1,
-    "collocations": [
-      "impact in society",
-      "impact development"
-    ],
-    "topic": "general"
-  },
-  {
-    "word": "develop",
-    "level": "B2",
-    "pos": "verb",
-    "meaning": "phát triển",
-    "example": "We need to develop new skills",
-    "source": "cefr,oxford",
-    "is_academic": false,
-    "frequency": 1,
-    "collocations": [
-      "develop in society",
-      "develop development"
-    ],
-    "topic": "general"
-  },
-  {
-    "word": "pollution",
-    "level": "B1",
-    "pos": "noun",
-    "meaning": "ô nhiễm",
-    "example": "Air pollution is a major issue",
-    "source": "cefr,oxford",
-    "is_academic": false,
-    "frequency": 1,
-    "collocations": [
-      "pollution in society",
-      "pollution development"
-    ],
-    "topic": "environment"
-  },
-  {
-    "word": "analyze",
-    "level": "B2-C1",
-    "pos": "verb",
-    "meaning": "phân tích",
-    "example": "We need to analyze the data",
-    "source": "cefr,oxford,awl",
-    "is_academic": true,
-    "frequency": 1,
-    "collocations": [
-      "analyze in society",
-      "analyze development"
-    ],
-    "topic": "general"
-  },
-  {
-    "word": "climate",
-    "level": "B1",
-    "pos": "noun",
-    "meaning": "khí hậu",
-    "example": "The climate is changing rapidly",
-    "source": "cefr,oxford",
-    "is_academic": false,
-    "frequency": 1,
-    "collocations": [
-      "climate in society",
-      "climate development"
-    ],
-    "topic": "environment"
-  },
-  {
-    "word": "strategy",
-    "level": "B2",
-    "pos": "noun",
-    "meaning": "chiến lược",
-    "example": "We need a long-term strategy",
-    "source": "cefr,oxford",
-    "is_academic": false,
-    "frequency": 1,
-    "collocations": [
-      "strategy in society",
-      "strategy development"
-    ],
-    "topic": "general"
-  },
-  {
-    "word": "significant",
-    "level": "B2-C1",
+    "word": "Anthropogenic",
+    "level": "C2",
     "pos": "adj",
-    "meaning": "đáng kể",
-    "example": "There was a significant change",
-    "source": "cefr,oxford,awl",
-    "is_academic": true,
-    "frequency": 1,
-    "collocations": [
-      "significant in society",
-      "significant development"
-    ],
-    "topic": "general"
+    "pronunciation": "/ˌæn.θrə.pəˈdʒen.ɪk/",
+    "meaning": "Do con người gây ra",
+    "synonym": "Man-made",
+    "topic": "Environment & Energy",
+    "example": "Most scientists agree that global warming is primarily anthropogenic, driven by carbon emissions."
   },
   {
-    "word": "consistent",
-    "level": "B2-C1",
+    "word": "Biodegradable",
+    "level": "C1",
     "pos": "adj",
-    "meaning": "nhất quán",
-    "example": "His performance is very consistent",
-    "source": "cefr,oxford,awl",
-    "is_academic": true,
-    "frequency": 1,
-    "collocations": [
-      "consistent in society",
-      "consistent development"
-    ],
-    "topic": "general"
+    "pronunciation": "/ˌbaɪ.əʊ.dɪˈɡreɪ.də.bəl/",
+    "meaning": "Phân hủy sinh học",
+    "synonym": "Eco-friendly",
+    "topic": "Environment & Energy",
+    "example": "Using biodegradable plastics can significantly reduce the amount of waste in landfills."
   },
   {
-    "word": "fluctuate",
-    "level": "B2-C1",
-    "pos": "verb",
-    "meaning": "",
-    "example": "",
-    "source": "cefr,awl",
-    "is_academic": true,
-    "frequency": 1,
-    "collocations": [
-      "fluctuate in society",
-      "fluctuate development"
-    ],
-    "topic": "general"
+    "word": "Cataclysmic",
+    "level": "C2",
+    "pos": "adj",
+    "pronunciation": "/ˌkæt.əˈklɪz.mɪk/",
+    "meaning": "Biến động, thảm khốc",
+    "synonym": "Disastrous",
+    "topic": "Environment & Energy",
+    "example": "A cataclysmic volcanic eruption could alter the entire planet's climate."
   },
   {
-    "word": "establish",
-    "level": "B2-C1",
-    "pos": "verb",
-    "meaning": "thiết lập",
-    "example": "They want to establish a new company",
-    "source": "cefr,oxford,awl",
-    "is_academic": true,
-    "frequency": 1,
-    "collocations": [
-      "establish in society",
-      "establish development"
-    ],
-    "topic": "general"
+    "word": "Combustion",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/kəmˈbʌs.tʃən/",
+    "meaning": "Sự đốt cháy (nhiên liệu)",
+    "synonym": "Burning",
+    "topic": "Environment & Energy",
+    "example": "The combustion of fossil fuels releases tons of greenhouse gases annually."
+  },
+  {
+    "word": "Contaminate",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/kənˈtæm.ɪ.neɪt/",
+    "meaning": "Làm ô nhiễm",
+    "synonym": "Pollute",
+    "topic": "Environment & Energy",
+    "example": "Chemical runoff from farming can easily contaminate nearby rivers and drinking water."
+  },
+  {
+    "word": "Deplete",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/dɪˈpliːt/",
+    "meaning": "Làm cạn kiệt",
+    "synonym": "Exhaust",
+    "topic": "Environment & Energy",
+    "example": "If we continue to exploit forests, we will deplete our oxygen sources and biodiversity."
+  },
+  {
+    "word": "Desalination",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌdiː.sæl.ɪˈneɪ.ʃən/",
+    "meaning": "Sự khử muối (nước biển)",
+    "synonym": "Purification",
+    "topic": "Environment & Energy",
+    "example": "Desalination plants provide fresh water in highly arid coastal regions."
+  },
+  {
+    "word": "Detrimental",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˌdet.rɪˈmen.təl/",
+    "meaning": "Có hại, bất lợi",
+    "synonym": "Harmful",
+    "topic": "Environment & Energy",
+    "example": "Acid rain has a detrimental effect on historic monuments and forests alike."
+  },
+  {
+    "word": "Devastate",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/ˈdev.ə.steɪt/",
+    "meaning": "Tàn phá, hủy hoại",
+    "synonym": "Destroy",
+    "topic": "Environment & Energy",
+    "example": "An earthquake can easily devastate coastal cities and cause massive economic losses."
+  },
+  {
+    "word": "Eco-friendly",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˌiː.kəʊˈfrend.li/",
+    "meaning": "Thân thiện môi trường",
+    "synonym": "Green",
+    "topic": "Environment & Energy",
+    "example": "Electric vehicles are considered eco-friendly options for modern urban commuting."
+  },
+  {
+    "word": "Ecosystem",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈiː.kəʊˌsɪs.təm/",
+    "meaning": "Hệ sinh thái",
+    "synonym": "Environment",
+    "topic": "Environment & Energy",
+    "example": "Every small insect plays a vital role in maintaining the balance of our ecosystem."
+  },
+  {
+    "word": "Effluent",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈef.lu.ənt/",
+    "meaning": "Nước thải công nghiệp",
+    "synonym": "Wastewater",
+    "topic": "Environment & Energy",
+    "example": "Factories are prohibited from dumping untreated effluent directly into water bodies."
+  },
+  {
+    "word": "Emission",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/iˈmɪʃ.ən/",
+    "meaning": "Khí thải, sự phát thải",
+    "synonym": "Discharge",
+    "topic": "Environment & Energy",
+    "example": "The agreement aims to reduce carbon emissions and achieve carbon neutrality."
+  },
+  {
+    "word": "Endangered",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ɪnˈdeɪn.dʒəd/",
+    "meaning": "Nguy cấp, sắp tuyệt chủng",
+    "synonym": "Threatened",
+    "topic": "Environment & Energy",
+    "example": "The panda was once an endangered species but has recovered thanks to breeding efforts."
+  },
+  {
+    "word": "Eradicate",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ɪˈræ.dɪ.keɪt/",
+    "meaning": "Xóa sổ, diệt trừ",
+    "synonym": "Eliminate",
+    "topic": "Environment & Energy",
+    "example": "Environmentalists hope to completely eradicate plastic bags from grocery stores."
+  },
+  {
+    "word": "Erode",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ɪˈrəʊd/",
+    "meaning": "Xói mòn, sụt giảm",
+    "synonym": "Wear away",
+    "topic": "Environment & Energy",
+    "example": "Strong coastal waves can quickly erode shorelines, endangering nearby properties."
+  },
+  {
+    "word": "Exploitation",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˌek.splɔɪˈteɪ.ʃən/",
+    "meaning": "Sự khai thác quá mức",
+    "synonym": "Overuse",
+    "topic": "Environment & Energy",
+    "example": "Uncontrolled exploitation of natural gas can lead to environmental degradation."
+  },
+  {
+    "word": "Extinct",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ɪkˈstɪŋkt/",
+    "meaning": "Tuyệt chủng",
+    "synonym": "Dead",
+    "topic": "Environment & Energy",
+    "example": "Dodo birds went extinct within a few decades of human arrival on their island."
+  },
+  {
+    "word": "Finite",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈfaɪ.naɪt/",
+    "meaning": "Có hạn",
+    "synonym": "Limited",
+    "topic": "Environment & Energy",
+    "example": "We must remember that fossil fuels are finite resources and will eventually run out."
+  },
+  {
+    "word": "Habitat",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈhæb.ɪ.tæt/",
+    "meaning": "Môi trường sống",
+    "synonym": "Home",
+    "topic": "Environment & Energy",
+    "example": "Deforestation forces wild animals to leave their natural habitat in search of food."
+  },
+  {
+    "word": "Imminent",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈɪm.ɪ.nənt/",
+    "meaning": "Sắp xảy ra (nguy hiểm)",
+    "synonym": "Impending",
+    "topic": "Environment & Energy",
+    "example": "Due to rising temperatures, scientists warn that a major glacier collapse is imminent."
+  },
+  {
+    "word": "Inundate",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈɪn.ʌn.deɪt/",
+    "meaning": "Ngập lụt, tràn ngập",
+    "synonym": "Flood",
+    "topic": "Environment & Energy",
+    "example": "Rising sea levels threaten to inundate low-lying coastal cities and island nations."
+  },
+  {
+    "word": "Mitigate",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈmɪt.ɪ.ɡeɪt/",
+    "meaning": "Giảm thiểu, làm dịu",
+    "synonym": "Reduce",
+    "topic": "Environment & Energy",
+    "example": "Planting more vegetation helps to mitigate the effects of carbon emissions."
+  },
+  {
+    "word": "Renewable",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/rɪˈnjuː.ə.bəl/",
+    "meaning": "Có thể tái tạo",
+    "synonym": "Sustainable",
+    "topic": "Environment & Energy",
+    "example": "Wind and solar power are are two of the most popular renewable energy forms."
+  },
+  {
+    "word": "Resilient",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/rɪˈzɪl.i.ənt/",
+    "meaning": "Kiên cường, phục hồi nhanh",
+    "synonym": "Tough",
+    "topic": "Environment & Energy",
+    "example": "Mangrove forests are highly resilient and act as natural shields against storms."
+  },
+  {
+    "word": "Scarcity",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈskeə.sə.ti/",
+    "meaning": "Sự khan hiếm",
+    "synonym": "Shortage",
+    "topic": "Environment & Energy",
+    "example": "Water scarcity is becoming a critical issue in desert regions and major cities."
+  },
+  {
+    "word": "Sustainable",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/səˈsteɪ.nə.bəl/",
+    "meaning": "Bền vững",
+    "synonym": "Eco-friendly",
+    "topic": "Environment & Energy",
+    "example": "We need to promote sustainable farming practices to avoid destroying topsoil."
+  },
+  {
+    "word": "Toxic",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˈtɒk.sɪk/",
+    "meaning": "Độc hại",
+    "synonym": "Poisonous",
+    "topic": "Environment & Energy",
+    "example": "Be careful when handling toxic waste; proper safety equipment is necessary."
+  },
+  {
+    "word": "Urbanization",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˌɜː.bən.aɪˈzeɪ.ʃən/",
+    "meaning": "Đô thị hóa",
+    "synonym": "Urban growth",
+    "topic": "Environment & Energy",
+    "example": "Rapid urbanization often leads to the destruction of green spaces on city outskirts."
+  },
+  {
+    "word": "Viable",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈvaɪ.ə.bəl/",
+    "meaning": "Khả thi",
+    "synonym": "Feasible",
+    "topic": "Environment & Energy",
+    "example": "Solar power has now become a financially viable alternative to coal stations."
+  },
+  {
+    "word": "Wildfire",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈwaɪld.faɪər/",
+    "meaning": "Cháy rừng",
+    "synonym": "Forest fire",
+    "topic": "Environment & Energy",
+    "example": "A dry summer paired with high winds created the perfect conditions for a massive wildfire."
+  },
+  {
+    "word": "Irreversible",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˌɪr.ɪˈvɜː.sə.bəl/",
+    "meaning": "Không thể đảo ngược",
+    "synonym": "Permanent",
+    "topic": "Environment & Energy",
+    "example": "The loss of coral reefs is an irreversible damage to ocean biodiversity."
+  },
+  {
+    "word": "Ecology",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/iˈmɒl.ə.dʒi/",
+    "meaning": "Sinh thái học",
+    "synonym": "Biology",
+    "topic": "Environment & Energy",
+    "example": "Studying local ecology allows us to better understand how species interact."
+  },
+  {
+    "word": "Conservation",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˌɒn.səˈveɪ.ʃən/",
+    "meaning": "Sự bảo tồn",
+    "synonym": "Protection",
+    "topic": "Environment & Energy",
+    "example": "Water conservation is essential during dry summer periods to avoid drought."
+  },
+  {
+    "word": "Degradation",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌdeɡ.rəˈdeɪ.ʃən/",
+    "meaning": "Sự suy thoái",
+    "synonym": "Worsening",
+    "topic": "Environment & Energy",
+    "example": "Soil degradation caused by intensive farming makes lands barren and dry."
+  },
+  {
+    "word": "Unprecedented",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ʌnˈpres.ɪ.den.tɪd/",
+    "meaning": "Chưa từng có tiền lệ",
+    "synonym": "New",
+    "topic": "Environment & Energy",
+    "example": "The region is experiencing an unprecedented drought that has lasted for over two years."
+  },
+  {
+    "word": "Acquisition",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌæk.wɪˈzɪʃ.ən/",
+    "meaning": "Sự tiếp thu, lĩnh hội",
+    "synonym": "Gaining",
+    "topic": "Education & Learning",
+    "example": "Language acquisition is much easier and faster during early childhood."
+  },
+  {
+    "word": "Cognitive",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈkɒɡ.nə.tɪv/",
+    "meaning": "Thuộc về nhận thức",
+    "synonym": "Mental",
+    "topic": "Education & Learning",
+    "example": "Puzzles and reading can stimulate children's cognitive development."
+  },
+  {
+    "word": "Compulsory",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/kəmˈpʌl.sər.i/",
+    "meaning": "Bắt buộc",
+    "synonym": "Mandatory",
+    "topic": "Education & Learning",
+    "example": "Primary school education is compulsory in almost all democratic countries."
+  },
+  {
+    "word": "Curriculum",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/kəˈrɪk.jə.ləm/",
+    "meaning": "Chương trình giảng dạy",
+    "synonym": "Syllabus",
+    "topic": "Education & Learning",
+    "example": "The school curriculum was restructured to include hands-on coding classes."
+  },
+  {
+    "word": "Pedagogy",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/ˈped.ə.ɡɒdʒ.i/",
+    "meaning": "Sư phạm học",
+    "synonym": "Teaching method",
+    "topic": "Education & Learning",
+    "example": "Modern pedagogy prioritizes critical thinking over mechanical rote-memorization."
+  },
+  {
+    "word": "Rote-learning",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈrəʊtˌlɜː.nɪŋ/",
+    "meaning": "Học vẹt, học thuộc lòng",
+    "synonym": "Memorization",
+    "topic": "Education & Learning",
+    "example": "Rote-learning is effective for vocabulary but fails to build deeper analytical skills."
+  },
+  {
+    "word": "Literacy",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈlɪt.ər.ə.si/",
+    "meaning": "Khả năng đọc viết",
+    "synonym": "Education",
+    "topic": "Education & Learning",
+    "example": "The country has achieved a 99% literacy rate due to free primary schooling."
+  },
+  {
+    "word": "Facilitate",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/fəˈsɪl.ɪ.teɪt/",
+    "meaning": "Tạo điều kiện, giúp đỡ",
+    "synonym": "Assist",
+    "topic": "Education & Learning",
+    "example": "An interactive environment is designed to facilitate active discussion and ideas."
+  },
+  {
+    "word": "Nurture",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/ˈnɜː.tʃər/",
+    "meaning": "Nuôi dưỡng, giáo dục",
+    "synonym": "Foster",
+    "topic": "Education & Learning",
+    "example": "Teachers seek to nurture a lifelong passion for reading in young kids."
+  },
+  {
+    "word": "Holistic",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/həʊˈlɪs.tɪk/",
+    "meaning": "Toàn diện",
+    "synonym": "Comprehensive",
+    "topic": "Education & Learning",
+    "example": "We believe in a holistic education model that values physical and mental states equal."
+  },
+  {
+    "word": "Prestigious",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/presˈtɪdʒ.əs/",
+    "meaning": "Uy tín, danh giá",
+    "synonym": "Reputable",
+    "topic": "Education & Learning",
+    "example": "Graduating from a prestigious university can open doors to executive roles."
+  },
+  {
+    "word": "Autonomy",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ɔːˈtɒn.ə.mi/",
+    "meaning": "Quyền tự quyết, tự học",
+    "synonym": "Independence",
+    "topic": "Education & Learning",
+    "example": "Giving children autonomy in selecting projects can boost their intrinsic drive."
+  },
+  {
+    "word": "Endeavor",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ɪnˈdev.ər/",
+    "meaning": "Nỗ lực hết mình",
+    "synonym": "Strive",
+    "topic": "Education & Learning",
+    "example": "Students should endeavor to complete their readings before attending seminars."
+  },
+  {
+    "word": "Methodology",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌmeθ.əˈdɒl.ə.dʒi/",
+    "meaning": "Phương pháp luận",
+    "synonym": "Approach",
+    "topic": "Education & Learning",
+    "example": "Our research methodology includes both surveys and real-time interviews."
+  },
+  {
+    "word": "Discipline",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈdɪs.ə.plɪn/",
+    "meaning": "Kỷ luật / Ngành học",
+    "synonym": "Subject",
+    "topic": "Education & Learning",
+    "example": "Mathematics is a highly analytical academic discipline required for statistics."
+  },
+  {
+    "word": "Assimilate",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/əˈsɪm.ɪ.leɪt/",
+    "meaning": "Tiêu hóa, đồng hóa",
+    "synonym": "Absorb",
+    "topic": "Education & Learning",
+    "example": "It takes time for new students to fully assimilate advanced academic formulas."
+  },
+  {
+    "word": "Tertiary",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈtɜː.ʃər.i/",
+    "meaning": "Thuộc bậc đại học",
+    "synonym": "Higher education",
+    "topic": "Education & Learning",
+    "example": "Tertiary instruction focuses on specialized skills and scientific research."
+  },
+  {
+    "word": "Criteria",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/kraɪˈtɪə.ri.ə/",
+    "meaning": "Các tiêu chí",
+    "synonym": "Standards",
+    "topic": "Education & Learning",
+    "example": "The admission criteria for graduate programs are extremely rigorous."
+  },
+  {
+    "word": "Comprehensive",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˌɒm.prɪˈhen.sɪv/",
+    "meaning": "Toàn diện, đầy đủ",
+    "synonym": "Thorough",
+    "topic": "Education & Learning",
+    "example": "She conducted a comprehensive study on the impact of tablets in classrooms."
+  },
+  {
+    "word": "Hypothesis",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/haɪˈpɒθ.ə.sɪs/",
+    "meaning": "Giả thuyết",
+    "synonym": "Theory",
+    "topic": "Education & Learning",
+    "example": "The findings supported our initial hypothesis that early reading reduces memory issues."
+  },
+  {
+    "word": "Plagiarism",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈpleɪ.dʒər.ɪ.zəm/",
+    "meaning": "Sự đạo văn",
+    "synonym": "Copying",
+    "topic": "Education & Learning",
+    "example": "The university has a zero-tolerance policy for any form of academic plagiarism."
+  },
+  {
+    "word": "Prerequisite",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌpriːˈrek.wɪ.zɪt/",
+    "meaning": "Điều kiện tiên quyết",
+    "synonym": "Requirement",
+    "topic": "Education & Learning",
+    "example": "Basic algebra is an absolute prerequisite for enrolling in advanced statistics courses."
+  },
+  {
+    "word": "Algorithm",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈæl.ɡə.rɪ.ðəm/",
+    "meaning": "Thuật toán",
+    "synonym": "Procedure",
+    "topic": "Technology & Innovation",
+    "example": "The search engine relies on a proprietary algorithm to sort results by speed."
+  },
+  {
+    "word": "Automate",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈɔː.tə.meɪt/",
+    "meaning": "Tự động hóa",
+    "synonym": "Computerize",
+    "topic": "Technology & Innovation",
+    "example": "Factories seek to automate mundane tasks like packing and sorting goods."
+  },
+  {
+    "word": "Cybersecurity",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌsaɪ.bə.sɪˈkjʊə.rə.ti/",
+    "meaning": "An ninh mạng",
+    "synonym": "Data protection",
+    "topic": "Technology & Innovation",
+    "example": "With more people working online, cybersecurity has become a priority for banks."
+  },
+  {
+    "word": "Disruptive",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/dɪsˈrʌp.tɪv/",
+    "meaning": "Mang tính đột phá/Đảo lộn",
+    "synonym": "Revolutionary",
+    "topic": "Technology & Innovation",
+    "example": "Smartphone technology was a highly disruptive innovation for cameras and notebooks."
+  },
+  {
+    "word": "Innovation",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˌɪn.əˈveɪ.ʃən/",
+    "meaning": "Sự đổi mới, sáng kiến",
+    "synonym": "Invention",
+    "topic": "Technology & Innovation",
+    "example": "Continuous innovation is essential for any tech company wishing to survive."
+  },
+  {
+    "word": "Obsolete",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˌɒb.səˈliːt/",
+    "meaning": "Lỗi thời, bị đào thải",
+    "synonym": "Outdated",
+    "topic": "Technology & Innovation",
+    "example": "Floppy disks became obsolete shortly after the invention of rewritable USB drives."
+  },
+  {
+    "word": "Optimize",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈɒp.tɪ.maɪz/",
+    "meaning": "Tối ưu hóa",
+    "synonym": "Maximize",
+    "topic": "Technology & Innovation",
+    "example": "Developers worked tirelessly to optimize the gaming code for older machines."
+  },
+  {
+    "word": "Sophisticated",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/səˈfɪs.tɪ.keɪ.tɪd/",
+    "meaning": "Tinh vi, phức tạp",
+    "synonym": "Advanced",
+    "topic": "Technology & Innovation",
+    "example": "Hackers now use highly sophisticated phishing emails that mimic standard bank notices."
+  },
+  {
+    "word": "Virtual",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˈvɜː.tʃu.ə.l/",
+    "meaning": "Ảo (trên máy tính)",
+    "synonym": "Simulated",
+    "topic": "Technology & Innovation",
+    "example": "Virtual environments allow student pilots to train in simulated risky weather."
+  },
+  {
+    "word": "Breakthrough",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈbreɪk.θruː/",
+    "meaning": "Bước đột phá",
+    "synonym": "Discovery",
+    "topic": "Technology & Innovation",
+    "example": "The synthesis of penicillin was a major medical breakthrough during the war."
+  },
+  {
+    "word": "Prevalent",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈprev.əl.ənt/",
+    "meaning": "Phổ biến, thịnh hành",
+    "synonym": "Widespread",
+    "topic": "Technology & Innovation",
+    "example": "Using clouds to store files is now a highly prevalent custom across corporations."
+  },
+  {
+    "word": "Digitalize",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈdɪdʒ.ɪ.təl.aɪz/",
+    "meaning": "Số hóa",
+    "synonym": "Computerize",
+    "topic": "Technology & Innovation",
+    "example": "The library is working to completely digitalize its historic collection of books."
+  },
+  {
+    "word": "Feasible",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈfiː.zə.bəl/",
+    "meaning": "Khả thi (về mặt kỹ thuật)",
+    "synonym": "Workable",
+    "topic": "Technology & Innovation",
+    "example": "Building colonizing bases on Mars is not considered technologically feasible today."
+  },
+  {
+    "word": "Telecommute",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˌtel.ɪ.kəˈmjuːt/",
+    "meaning": "Làm việc từ xa qua mạng",
+    "synonym": "Work from home",
+    "topic": "Technology & Innovation",
+    "example": "The company allows all staff members to telecommute three days a week."
+  },
+  {
+    "word": "State-of-the-art",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˌsteɪt.əv.ðiːˈɑːt/",
+    "meaning": "Hiện đại nhất",
+    "synonym": "Cutting-edge",
+    "topic": "Technology & Innovation",
+    "example": "The facility is equipped with state-of-the-art diagnostic screens and scanners."
+  },
+  {
+    "word": "Revolutionize",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˌrev.əˈluː.ʃən.aɪz/",
+    "meaning": "Cách mạng hóa",
+    "synonym": "Transform",
+    "topic": "Technology & Innovation",
+    "example": "Generative AI is set to completely revolutionize code writing and illustration."
+  },
+  {
+    "word": "Ubiquitous",
+    "level": "C2",
+    "pos": "adj",
+    "pronunciation": "/juːˈbɪk.wɪ.təs/",
+    "meaning": "Ở đâu cũng có, phổ biến",
+    "synonym": "Omnipresent",
+    "topic": "Technology & Innovation",
+    "example": "Smartphones are absolutely ubiquitous now, regardless of user ages and regions."
+  },
+  {
+    "word": "Asset",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈæs.et/",
+    "meaning": "Tài sản",
+    "synonym": "Possession",
+    "topic": "Work & Economy",
+    "example": "Excellent communication skills are a highly valued asset in negotiation rooms."
+  },
+  {
+    "word": "Commodity",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/kəˈmɒd.ə.ti/",
+    "meaning": "Hàng hóa, nhu yếu phẩm",
+    "synonym": "Product",
+    "topic": "Work & Economy",
+    "example": "Crude oil remains the most heavily traded energy commodity globally."
+  },
+  {
+    "word": "Deficit",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈdef.ɪ.sɪt/",
+    "meaning": "Sự thâm hụt ngân sách",
+    "synonym": "Shortfall",
+    "topic": "Work & Economy",
+    "example": "Lower tax brackets can lead to a widening national budget deficit."
+  },
+  {
+    "word": "Entrepreneur",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌɒn.trə.prəˈnɜːr/",
+    "meaning": "Doanh nhân khởi nghiệp",
+    "synonym": "Founder",
+    "topic": "Work & Economy",
+    "example": "An entrepreneur often must tolerate high levels of ambiguity and risk."
+  },
+  {
+    "word": "Incentive",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ɪnˈsen.tɪv/",
+    "meaning": "Sự khích lệ, động lực",
+    "synonym": "Motivation",
+    "topic": "Work & Economy",
+    "example": "Performance bonuses act as a powerful incentive for marketing employees."
+  },
+  {
+    "word": "Merger",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈmɜː.dʒər/",
+    "meaning": "Sự sáp nhập (công ty)",
+    "synonym": "Combination",
+    "topic": "Work & Economy",
+    "example": "The merger of the two massive banks created a monopoly in the country."
+  },
+  {
+    "word": "Revenue",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈrev.ən.juː/",
+    "meaning": "Doanh thu",
+    "synonym": "Income",
+    "topic": "Work & Economy",
+    "example": "Most digital newspapers generate the bulk of their revenue from ads."
+  },
+  {
+    "word": "Subsidize",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/ˈsʌb.sɪ.daɪz/",
+    "meaning": "Trợ cấp tiền",
+    "synonym": "Fund",
+    "topic": "Work & Economy",
+    "example": "The government seeks to subsidize electric cars to boost clean alternatives."
+  },
+  {
+    "word": "Dismissal",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/dɪsˈmɪs.əl/",
+    "meaning": "Sự sa thải nhân viên",
+    "synonym": "Firing",
+    "topic": "Work & Economy",
+    "example": "Unfair dismissal lawsuits can run up major legal expenses for corporations."
+  },
+  {
+    "word": "Productivity",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˌprɒd.ʌkˈtɪv.ə.ti/",
+    "meaning": "Năng suất lao động",
+    "synonym": "Efficiency",
+    "topic": "Work & Economy",
+    "example": "Investing in modern computer equipment boosts employee productivity."
+  },
+  {
+    "word": "Monopoly",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/məˈmɒp.əl.i/",
+    "meaning": "Sự độc quyền thị trường",
+    "synonym": "Domination",
+    "topic": "Work & Economy",
+    "example": "Standard antitrust laws are structured to prevent any single company monopoly."
+  },
+  {
+    "word": "Inflation",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ɪnˈfleɪ.ʃən/",
+    "meaning": "Sự lạm phát, mất giá tiền",
+    "synonym": "Price rise",
+    "topic": "Work & Economy",
+    "example": "High levels of inflation reduce the actual purchasing power of families."
+  },
+  {
+    "word": "Fluctuate",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈflʌk.tʃu.eɪt/",
+    "meaning": "Biến động, dao động",
+    "synonym": "Vary",
+    "topic": "Work & Economy",
+    "example": "Oil prices will often fluctuate wildly based on global supply chains."
+  },
+  {
+    "word": "Prosperity",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/prɒˈsper.ə.ti/",
+    "meaning": "Sự thịnh vượng, giàu có",
+    "synonym": "Wealth",
+    "topic": "Work & Economy",
+    "example": "Free trading routes can boost international economic growth and prosperity."
+  },
+  {
+    "word": "Outsource",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈaʊt.sɔːs/",
+    "meaning": "Thuê ngoài nhân sự",
+    "synonym": "Subcontract",
+    "topic": "Work & Economy",
+    "example": "We plan to outsource our IT services to a specialized external vendor."
+  },
+  {
+    "word": "Lucrative",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈluː.krə.tɪv/",
+    "meaning": "Sinh lợi cao, béo bở",
+    "synonym": "Profitable",
+    "topic": "Work & Economy",
+    "example": "Real estate investment can prove extremely lucrative in fast-growing cities."
+  },
+  {
+    "word": "Recession",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/rɪˈseʃ.ən/",
+    "meaning": "Sự suy thoái kinh tế",
+    "synonym": "Depression",
+    "topic": "Work & Economy",
+    "example": "During a recession, governments often reduce interest rates to boost buying."
+  },
+  {
+    "word": "Contemporary",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/kənˈtem.pər.ər.i/",
+    "meaning": "Đương đại, hiện đại",
+    "synonym": "Modern",
+    "topic": "Society & Culture",
+    "example": "Contemporary art forms often challenge historic aesthetics and definitions."
+  },
+  {
+    "word": "Discrimination",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/dɪsˌkrɪm.ɪˈneɪ.ʃən/",
+    "meaning": "Sự phân biệt đối xử",
+    "synonym": "Prejudice",
+    "topic": "Society & Culture",
+    "example": "Active laws seek to bar gender-based discrimination in modern job markets."
+  },
+  {
+    "word": "Diversity",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/daɪˈvɜː.sə.ti/",
+    "meaning": "Sự đa dạng",
+    "synonym": "Variety",
+    "topic": "Society & Culture",
+    "example": "Having high cultural diversity within modern cities can enrich social hubs."
+  },
+  {
+    "word": "Heritage",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈher.ɪ.tɪdʒ/",
+    "meaning": "Di sản quốc gia",
+    "synonym": "Legacy",
+    "topic": "Society & Culture",
+    "example": "The government is dedicated to protecting our historic architectural heritage."
+  },
+  {
+    "word": "Indigenous",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ɪnˈdɪdʒ.ɪ.nəs/",
+    "meaning": "Bản địa",
+    "synonym": "Native",
+    "topic": "Society & Culture",
+    "example": "We should study and protect the botanical knowledge of indigenous tribes."
+  },
+  {
+    "word": "Integration",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌɪn.tɪˈɡreɪ.ʃən/",
+    "meaning": "Sự hội nhập, hòa nhập",
+    "synonym": "Assimilation",
+    "topic": "Society & Culture",
+    "example": "The policy promotes the seamless integration of immigrant families into districts."
+  },
+  {
+    "word": "Migration",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/maɪˈɡreɪ.ʃən/",
+    "meaning": "Sự di cư",
+    "synonym": "Movement",
+    "topic": "Society & Culture",
+    "example": "Economic issues lead to a massive migration of working youths into capitals."
+  },
+  {
+    "word": "Poverty",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈpɒv.ə.ti/",
+    "meaning": "Sự nghèo đói",
+    "synonym": "Destitution",
+    "topic": "Society & Culture",
+    "example": "The foundation focused on fighting child poverty by funding schools."
+  },
+  {
+    "word": "Radical",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈræd.ɪ.kəl/",
+    "meaning": "Triệt để, căn bản",
+    "synonym": "Fundamental",
+    "topic": "Society & Culture",
+    "example": "The invention of printing methods triggered a radical shift in instruction."
+  },
+  {
+    "word": "Segregation",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌseɡ.rɪˈɡeɪ.ʃən/",
+    "meaning": "Sự phân biệt chủng tộc/tách riêng",
+    "synonym": "Separation",
+    "topic": "Society & Culture",
+    "example": "Decades ago, segregation laws barred minorities from entering top universities."
+  },
+  {
+    "word": "Stereotype",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈster.i.ə.taɪp/",
+    "meaning": "Định kiến, khuôn mẫu",
+    "synonym": "Fixed image",
+    "topic": "Society & Culture",
+    "example": "It is unfair to stereotype an entire country based on a few movie tropes."
+  },
+  {
+    "word": "Xenophobia",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/ˌzen.əˈfəʊ.bi.ə/",
+    "meaning": "Hội chứng sợ/ghét người lạ",
+    "synonym": "Racism",
+    "topic": "Society & Culture",
+    "example": "A rise in nationalist movements can fuel xenophobia and hate speech online."
+  },
+  {
+    "word": "Egalitarian",
+    "level": "C2",
+    "pos": "adj",
+    "pronunciation": "/ɪˌɡæl.ɪˈteə.ri.ən/",
+    "meaning": "Bình đẳng xã hội",
+    "synonym": "Equal",
+    "topic": "Society & Culture",
+    "example": "The reformers sought to establish an egalitarian system with equal basic pays."
+  },
+  {
+    "word": "Acute",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/əˈkjuːt/",
+    "meaning": "Cấp tính (bệnh) / sâu sắc",
+    "synonym": "Severe",
+    "topic": "Health & Well-being",
+    "example": "He was rushed to hospital due to an acute attack of abdominal pain."
+  },
+  {
+    "word": "Chronic",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˈkrɒn.ɪk/",
+    "meaning": "Mãn tính, kéo dài",
+    "synonym": "Long-term",
+    "topic": "Health & Well-being",
+    "example": "Chronic stress is known to damage sleeping patterns and heart rates over time."
+  },
+  {
+    "word": "Deficiency",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/dɪˈfɪʃ.ən.si/",
+    "meaning": "Sự thiếu hụt chất",
+    "synonym": "Shortage",
+    "topic": "Health & Well-being",
+    "example": "A serious deficiency in Vitamin D can weaken teeth and overall bone structures."
+  },
+  {
+    "word": "Epidemic",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˌep.ɪˈdem.ɪk/",
+    "meaning": "Trận dịch bệnh lớn",
+    "synonym": "Outbreak",
+    "topic": "Health & Well-being",
+    "example": "The global agency acted swiftly to contain the respiratory checkup epidemic."
+  },
+  {
+    "word": "Sedentary",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈsed.ən.tər.i/",
+    "meaning": "Thụ động, ít vận động",
+    "synonym": "Inactive",
+    "topic": "Health & Well-being",
+    "example": "Sitting in front of a monitor all day causes a sedentary lifestyle."
+  },
+  {
+    "word": "Well-being",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˌwelˈbiː.ɪŋ/",
+    "meaning": "Trạng thái hạnh phúc, khỏe",
+    "synonym": "Welfare",
+    "topic": "Health & Well-being",
+    "example": "Daily meditation and light workouts are essential for student mental well-being."
+  },
+  {
+    "word": "Alleviate",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/əˈmiː.vi.eɪt/",
+    "meaning": "Làm dịu bớt, xoa dịu",
+    "synonym": "Relieve",
+    "topic": "Health & Well-being",
+    "example": "Holding a cold compress on your wrist helps to alleviate the swelling."
+  },
+  {
+    "word": "Anxiety",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/æŋˈzaɪ.ə.ti/",
+    "meaning": "Chứng lo âu, bồn chồn",
+    "synonym": "Worry",
+    "topic": "Health & Well-being",
+    "example": "Exam anxiety can prevented by thorough study habits throughout the term."
+  },
+  {
+    "word": "Prevalent",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈprev.əl.ənt/",
+    "meaning": "Thịnh hành, phổ biến",
+    "synonym": "Widespread",
+    "topic": "Health & Well-being",
+    "example": "Dengue fever remains prevalent in tropical regions during monsoon months."
+  },
+  {
+    "word": "Deteriorate",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/dɪˈtɪə.ri.ə.reɪt/",
+    "meaning": "Suy giảm, xấu đi",
+    "synonym": "Worsen",
+    "topic": "Health & Well-being",
+    "example": "In severe cases, the patient's breathing can rapidly deteriorate without aid."
+  },
+  {
+    "word": "Metabolism",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/məˈtæb.əl.ɪ.zəm/",
+    "meaning": "Sự trao đổi chất",
+    "synonym": "Energy burn",
+    "topic": "Health & Well-being",
+    "example": "Regular weight training can help boost your resting metabolism rate."
+  },
+  {
+    "word": "Longevity",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/lɒnˈdʒev.ə.ti/",
+    "meaning": "Sự trường thọ, tuổi thọ",
+    "synonym": "Life expectancy",
+    "topic": "Health & Well-being",
+    "example": "A balanced vegetable diet and low-stress environments promote longevity."
+  },
+  {
+    "word": "Prognosis",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/prɒɡˈnəʊ.sɪs/",
+    "meaning": "Tiên lượng bệnh",
+    "synonym": "Forecast",
+    "topic": "Health & Well-being",
+    "example": "Early diagnosis of heart issues significantly improves the overall patient prognosis."
+  },
+  {
+    "word": "Aesthetic",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/esˈθet.ɪk/",
+    "meaning": "Thuộc về thẩm mỹ nghệ thuật",
+    "synonym": "Artistic",
+    "topic": "Entertainment & Media",
+    "example": "Minimalist websites are highly praised for their clean design and modern aesthetic."
+  },
+  {
+    "word": "Depict",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/dɪˈpɪkt/",
+    "meaning": "Khắc họa, mô tả nhân vật",
+    "synonym": "Portray",
+    "topic": "Entertainment & Media",
+    "example": "Classic novels seek to depict the realities of everyday worker families."
+  },
+  {
+    "word": "Distort",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/dɪˈstɔːt/",
+    "meaning": "Bóp méo (sự thật/thông tin)",
+    "synonym": "Twist",
+    "topic": "Entertainment & Media",
+    "example": "Clickbait headlines often distort actual quotes to trigger shock views."
+  },
+  {
+    "word": "Evoke",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/iˈvəʊk/",
+    "meaning": "Gợi lên cảm xúc mạnh",
+    "synonym": "Arouse",
+    "topic": "Entertainment & Media",
+    "example": "The movie's melancholic music score was designed to evoke childhood nostalgia."
+  },
+  {
+    "word": "Mainstream",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˈmeɪn.striːm/",
+    "meaning": "Chính thống, đại chúng",
+    "synonym": "Conventional",
+    "topic": "Entertainment & Media",
+    "example": "Some indie artists actively avoid signing with major mainstream media labels."
+  },
+  {
+    "word": "Thought-provoking",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˈθɔːt.prəˌvəʊ.kɪŋ/",
+    "meaning": "Đáng suy ngẫm, sâu sắc",
+    "synonym": "Inspiring",
+    "topic": "Entertainment & Media",
+    "example": "The science fiction show offered a thought-provoking message about modern dependencies."
+  },
+  {
+    "word": "Censorship",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈsen.sə.ʃɪp/",
+    "meaning": "Sự kiểm duyệt nội dung",
+    "synonym": "Restriction",
+    "topic": "Entertainment & Media",
+    "example": "Strict censorship rules are enforced to make sure shows remain kid-safe."
+  },
+  {
+    "word": "Propaganda",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌprɒp.əˈɡæn.də/",
+    "meaning": "Sự tuyên truyền chính trị",
+    "synonym": "Promotion",
+    "topic": "Entertainment & Media",
+    "example": "During the cold war, governments used radio channels to broadcast political propaganda."
+  },
+  {
+    "word": "Sensationalism",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/senˈseɪ.ʃən.əl.ɪ.zəm/",
+    "meaning": "Xu hướng giật gân (báo chí)",
+    "synonym": "Hype",
+    "topic": "Entertainment & Media",
+    "example": "Modern online news channels depend on sensationalism to generate fast page click rates."
+  },
+  {
+    "word": "Plausible",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈplɔː.zə.bəl/",
+    "meaning": "Nghe có vẻ hợp lý",
+    "synonym": "Believable",
+    "topic": "Entertainment & Media",
+    "example": "The director provided a plausible defense for changing the book's highly controversial ending."
+  },
+  {
+    "word": "Exaggerate",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ɪɡˈzædʒ.ə.reɪt/",
+    "meaning": "Phóng đại tính năng",
+    "synonym": "Overstate",
+    "topic": "Advertising & Consumerism",
+    "example": "Advertisements are often structured to exaggerate product performance."
+  },
+  {
+    "word": "Subliminal",
+    "level": "C2",
+    "pos": "adj",
+    "pronunciation": "/ˌsubˈlɪm.ɪ.nəl/",
+    "meaning": "Thuộc tiềm thức",
+    "synonym": "Subconscious",
+    "topic": "Advertising & Consumerism",
+    "example": "Companies include subliminal cues in backgrounds to trigger purchase drives."
+  },
+  {
+    "word": "Billboard",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈbɪl.bɔːd/",
+    "meaning": "Biển quảng cáo ngoài trời",
+    "synonym": "Poster board",
+    "topic": "Advertising & Consumerism",
+    "example": "The highway is lined with billboard displays pushing latest smartphone models."
+  },
+  {
+    "word": "Coalition",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌkəʊ.əˈlɪʃ.ən/",
+    "meaning": "Liên minh chính phủ",
+    "synonym": "Alliance",
+    "topic": "Politics & Law",
+    "example": "The minor parties formed a coalition to secure a parliamentary majority."
+  },
+  {
+    "word": "Legislation",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˌledʒ.ɪˈsleɪ.ʃən/",
+    "meaning": "Bộ luật, sự lập pháp",
+    "synonym": "Law",
+    "topic": "Politics & Law",
+    "example": "Specialized legislation was proposed to target cybersecurity and digital crimes."
+  },
+  {
+    "word": "Offender",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/əˈfen.dər/",
+    "meaning": "Người phạm tội",
+    "synonym": "Criminal",
+    "topic": "Politics & Law",
+    "example": "A first-time offender often receives probation instead of an immediate prison sentence."
+  },
+  {
+    "word": "Sovereignty",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/ˈsɒv.rɪn.ti/",
+    "meaning": "Chủ quyền tối cao quốc gia",
+    "synonym": "Autonomy",
+    "topic": "Politics & Law",
+    "example": "The treaty guarantees the territorial sovereignty and autonomy of smaller states."
+  },
+  {
+    "word": "Plunge",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/plʌndʒ/",
+    "meaning": "Lao dốc, giảm mạnh đột ngột",
+    "synonym": "Plummet",
+    "topic": "Phân tích bảng biểu",
+    "example": "The company's profit plunged by thirty percent in the fourth quarter."
+  },
+  {
+    "word": "Rocket",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/ˈrɒk.ɪt/",
+    "meaning": "Tăng vọt rất nhanh",
+    "synonym": "Soar",
+    "topic": "Phân tích bảng biểu",
+    "example": "Orders for online educational courses rocketed during the remote learning boom."
+  },
+  {
+    "word": "Plateau",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈplæt.əʊ/",
+    "meaning": "Đạt trạng thái bình ổn, không dao động",
+    "synonym": "Stabilize",
+    "topic": "Phân tích bảng biểu",
+    "example": "After a period of rapid development, the subscriber base began to plateau."
+  },
+  {
+    "word": "Substantial",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/səbˈstæn.ʃəl/",
+    "meaning": "Đáng kể, quan trọng",
+    "synonym": "Significant",
+    "topic": "Phân tích bảng biểu",
+    "example": "The line graph portrays a substantial increase in retail sales over three years."
+  },
+  {
+    "word": "Marginal",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈmɑː.dʒɪ.nəl/",
+    "meaning": "Nhỏ, không đáng kể ở rìa",
+    "synonym": "Slight",
+    "topic": "Phân tích bảng biểu",
+    "example": "Customers reported only a marginal change in delivery speeds under the old model."
+  },
+  {
+    "word": "Climb",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/klaɪm/",
+    "meaning": "Tăng trưởng đều đặn",
+    "synonym": "Ascend",
+    "topic": "Phân tích bảng biểu",
+    "example": "Global air travel demand steadily climbed to return to historical peaks."
+  },
+  {
+    "word": "Surge",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/sɜːdʒ/",
+    "meaning": "Sự tăng vọt đột biến",
+    "synonym": "Leap",
+    "topic": "Phân tích bảng biểu",
+    "example": "A sudden surge in web traffic crashed the ticketing platform server."
+  },
+  {
+    "word": "Oscillate",
+    "level": "C2",
+    "pos": "v",
+    "pronunciation": "/ˈɒs.ɪ.leɪt/",
+    "meaning": "Dao động qua lại liên tục",
+    "synonym": "Fluctuate",
+    "topic": "Phân tích bảng biểu",
+    "example": "The daily exchange rate oscillates within a narrow margin of one percent."
+  },
+  {
+    "word": "Downward",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˈdaʊn.wəd/",
+    "meaning": "Đi xuống, có xu hướng giảm",
+    "synonym": "Declining",
+    "topic": "Phân tích bảng biểu",
+    "example": "The bar chart clearly documents a downward trajectory in regional coal usage."
+  },
+  {
+    "word": "Peak",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/piːk/",
+    "meaning": "Đạt đỉnh điểm",
+    "synonym": "Max out",
+    "topic": "Phân tích bảng biểu",
+    "example": "Electricity demand usually peaks at around seven in the evening."
+  },
+  {
+    "word": "Anomalous",
+    "level": "C2",
+    "pos": "adj",
+    "pronunciation": "/əˈnɒm.əl.əs/",
+    "meaning": "Bất thường, dị thường",
+    "synonym": "Abnormal",
+    "topic": "Phân tích bảng biểu",
+    "example": "Analysts removed the anomalous results to keep the visual line representative."
+  },
+  {
+    "word": "Correlate",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈkɒr.ə.leɪt/",
+    "meaning": "Có mối tương quan lẫn nhau",
+    "synonym": "Associate",
+    "topic": "Phân tích bảng biểu",
+    "example": "Physical fitness levels closely correlate with improved mental alertness indices."
+  },
+  {
+    "word": "Discrepancy",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/dɪˈskrep.ən.si/",
+    "meaning": "Sự khác biệt, sự không khớp",
+    "synonym": "Inconsistency",
+    "topic": "Phân tích bảng biểu",
+    "example": "We must explain the large discrepancy between the two independent reports."
+  },
+  {
+    "word": "Precipitously",
+    "level": "C2",
+    "pos": "adv",
+    "pronunciation": "/prɪˈsɪp.ɪ.təs.li/",
+    "meaning": "Đột ngột và rất nhanh",
+    "synonym": "Abruptly",
+    "topic": "Phân tích bảng biểu",
+    "example": "Tourism income dropped precipitously following the suspension of flights."
+  },
+  {
+    "word": "Stabilize",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/ˈsteɪ.bə.laɪz/",
+    "meaning": "Bình ổn, giữ ổn định",
+    "synonym": "Level off",
+    "topic": "Phân tích bảng biểu",
+    "example": "After three weeks of extreme volatility, gas prices finally began to stabilize."
+  },
+  {
+    "word": "Proportionate",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/prəˈpɔː.ʃən.ət/",
+    "meaning": "Tỉ lệ thuận, tương xứng",
+    "synonym": "Commensurate",
+    "topic": "Phân tích bảng biểu",
+    "example": "The budget allocation should be proportionate to the size of the target audience."
+  },
+  {
+    "word": "Exponential",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˌek.spəˈnen.ʃəl/",
+    "meaning": "Tăng trưởng theo cấp số nhân",
+    "synonym": "Geometric",
+    "topic": "Phân tích bảng biểu",
+    "example": "The cloud platform experienced exponential data generation within its first year."
+  },
+  {
+    "word": "Trough",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/trɒf/",
+    "meaning": "Điểm đáy, mức thấp nhất",
+    "synonym": "Lowest point",
+    "topic": "Phân tích bảng biểu",
+    "example": "Economic output hit its lowest trough in April before rebound signs appeared."
+  },
+  {
+    "word": "Disproportionate",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˌdɪs.prəˈpɔː.ʃən.ət/",
+    "meaning": "Không tương xứng, bất cân xứng",
+    "synonym": "Unequal",
+    "topic": "Phân tích bảng biểu",
+    "example": "A disproportionate percentage of high-band scores came from candidates with English contexts."
+  },
+  {
+    "word": "Undergo",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/ˌʌn.dəˈɡəʊ/",
+    "meaning": "Trải qua biến đổi",
+    "synonym": "Experience",
+    "topic": "Phân tích bảng biểu",
+    "example": "The original graph underwent five revisions to focus on core metrics."
+  },
+  {
+    "word": "Sequential",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/sɪˈkwen.ʃəl/",
+    "meaning": "Theo trình tự tuần tự",
+    "synonym": "Consecutive",
+    "topic": "Phân tích quy trình",
+    "example": "The diagram displays the sequential phases of standard papermaking."
+  },
+  {
+    "word": "Phase",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/feɪz/",
+    "meaning": "Giai đoạn trong chu kỳ",
+    "synonym": "Stage",
+    "topic": "Phân tích quy trình",
+    "example": "In the initial heating phase, raw clay blocks are dried at low temperatures."
+  },
+  {
+    "word": "Precede",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/prɪˈsiːd/",
+    "meaning": "Đi trước, xảy ra trước",
+    "synonym": "Antedate",
+    "topic": "Phân tích quy trình",
+    "example": "Sorting of glass items must precede the crushing and recycling process."
+  },
+  {
+    "word": "Subsequent",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˈsʌb.sɪ.kwənt/",
+    "meaning": "Kế tiếp, xảy ra sau đó",
+    "synonym": "Succeeding",
+    "topic": "Phân tích quy trình",
+    "example": "In the subsequent step, clean granules are fed into primary heating barrels."
+  },
+  {
+    "word": "Convert",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/kənˈvɜːt/",
+    "meaning": "Biến đổi thành dạng khác",
+    "synonym": "Transform",
+    "topic": "Phân tích quy trình",
+    "example": "Special turbine generators help convert steam power into electricity."
+  },
+  {
+    "word": "Extract",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/ɪkˈstrækt/",
+    "meaning": "Chiết xuất, trích xuất",
+    "synonym": "Remove",
+    "topic": "Phân tích quy trình",
+    "example": "A centrifuge is utilized to extract dense oil layers from the herbal solution."
+  },
+  {
+    "word": "Refine",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/rɪˈfaɪn/",
+    "meaning": "Tinh chế, cải tiến chất lượng",
+    "synonym": "Purify",
+    "topic": "Phân tích quy trình",
+    "example": "We refine gold ores in deep smelters to discharge all non-metallic segments."
+  },
+  {
+    "word": "Assemble",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/əˈsem.bəl/",
+    "meaning": "Lắp ráp lại với nhau",
+    "synonym": "Put together",
+    "topic": "Phân tích quy trình",
+    "example": "Robotic arms assemble the microprocessors before human inspects the chips."
+  },
+  {
+    "word": "Simultaneous",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˌsɪm.əlˈteɪ.ni.əs/",
+    "meaning": "Đồng thời, cùng một lúc",
+    "synonym": "Concurrent",
+    "topic": "Phân tích quy trình",
+    "example": "Modern software supports simultaneous monitoring of five boiler rooms."
+  },
+  {
+    "word": "Incorporate",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/ɪnˈkɔː.pər.eɪt/",
+    "meaning": "Tích hợp, kết hợp vào",
+    "synonym": "Integrate",
+    "topic": "Phân tích quy trình",
+    "example": "Water factories incorporate ozone gas to eliminate bacteria without trace."
+  },
+  {
+    "word": "Mechanism",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈmek.ə.nɪ.zəm/",
+    "meaning": "Cơ chế hoạt động, bộ máy",
+    "synonym": "System",
+    "topic": "Phân tích quy trình",
+    "example": "The escape mechanism triggers automatically in case of excessive steam build."
+  },
+  {
+    "word": "Discard",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/dɪˈskɑːd/",
+    "meaning": "Loại bỏ, vứt bỏ",
+    "synonym": "Throw away",
+    "topic": "Phân tích quy trình",
+    "example": "Inspectors immediately discard contaminated containers at the very first gate."
+  },
+  {
+    "word": "Convey",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/kənˈveɪ/",
+    "meaning": "Vận chuyển, chuyển tải",
+    "synonym": "Transport",
+    "topic": "Phân tích quy trình",
+    "example": "Heavy rubber belts convey coal stones directly into boiling cells."
+  },
+  {
+    "word": "Coagulate",
+    "level": "C2",
+    "pos": "v",
+    "pronunciation": "/kəʊˈæɡ.jə.leɪt/",
+    "meaning": "Đông tụ, làm đông lại",
+    "synonym": "Curdle",
+    "topic": "Phân tích quy trình",
+    "example": "Acid chemicals instruct milk blocks to coagulate during the tofu-making cycle."
+  },
+  {
+    "word": "Evaporate",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/ɪˈvæp.ər.eɪt/",
+    "meaning": "Làm bốc hơi, làm khô nước",
+    "synonym": "Vaporize",
+    "topic": "Phân tích quy trình",
+    "example": "Sunlight acts to evaporate saltwater, leaving behind pure food salt."
+  },
+  {
+    "word": "Intermittent",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˌɪn.təˈmɪt.ənt/",
+    "meaning": "Gián đoạn, từng cơn he",
+    "synonym": "Sporadic",
+    "topic": "Phân tích quy trình",
+    "example": "The turbine operates in an intermittent mode to prevent motor melting."
+  },
+  {
+    "word": "Catalyze",
+    "level": "C2",
+    "pos": "v",
+    "pronunciation": "/ˈkæt.əl.aɪz/",
+    "meaning": "Xúc tác, đẩy nhanh quá trình",
+    "synonym": "Accelerate",
+    "topic": "Phân tích quy trình",
+    "example": "Heat-storing granules act to catalyze the plastic breakdown cycle safely."
+  },
+  {
+    "word": "Recirculate",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˌriːˈsɜː.kjə.leɪt/",
+    "meaning": "Tuần hoàn, cho chạy mòn lại",
+    "synonym": "Recycle",
+    "topic": "Phân tích quy trình",
+    "example": "Pumps recirculate hot steam back into original tubes to preserve energy."
+  },
+  {
+    "word": "Systematic",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˌsɪs.təˈmæt.ɪk/",
+    "meaning": "Có hệ thống, bài bản",
+    "synonym": "Methodical",
+    "topic": "Phân tích quy trình",
+    "example": "Engineers carry out a systematic test on water levels every morning."
+  },
+  {
+    "word": "Terminate",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈtɜː.mɪ.neɪt/",
+    "meaning": "Chấm dứt, kết thúc tiến trình",
+    "synonym": "Conclude",
+    "topic": "Phân tích quy trình",
+    "example": "A red lever allows technicians to terminate the process in emergency scenarios."
+  },
+  {
+    "word": "Culinary",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈkʌl.ɪ.nər.i/",
+    "meaning": "Liên quan đến bếp núc, ẩm thực",
+    "synonym": "Cooking-related",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "The culinary academy offers workshops taught by master chefs."
+  },
+  {
+    "word": "Gourmet",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈɡʊə.meɪ/",
+    "meaning": "Thượng hạng, sành ăn",
+    "synonym": "Epicurean",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "The corner shop sells gourmet oils and aged cheeses imported from Italy."
+  },
+  {
+    "word": "Plentiful",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˈplen.tɪ.fəl/",
+    "meaning": "Dồi dào, phong phú",
+    "synonym": "Abundant",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "Strawberries are cheap and plentiful in the local markets during May."
+  },
+  {
+    "word": "Infuse",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ɪnˈfjuːz/",
+    "meaning": "Ngâm, chiết rót hương vị",
+    "synonym": "Steep",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "To make traditional herbs soup, we infuse tea strips in hot broth for ten minutes."
+  },
+  {
+    "word": "Simmer",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/ˈsɪm.ər/",
+    "meaning": "Ninh nhỏ lửa",
+    "synonym": "Stew",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "Leave the bone mixture to simmer over low gas to harvest delicious juices."
+  },
+  {
+    "word": "Savor",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈseɪ.vər/",
+    "meaning": "Thưởng thức chu đáo",
+    "synonym": "Relish",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "Take time to slowly savor your dessert instead of eating in a hurry."
+  },
+  {
+    "word": "Nutritious",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/njuːˈtrɪʃ.əs/",
+    "meaning": "Bổ dưỡng, giàu dinh dưỡng",
+    "synonym": "Wholesome",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "Porridge is a fast and nutritious breakfast for winter school days."
+  },
+  {
+    "word": "Succulent",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈsʌk.jə.lənt/",
+    "meaning": "Mọng nước và ngon miệng",
+    "synonym": "Juicy",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "The succulent beef steak melted on the tongue, drawing satisfied reviews."
+  },
+  {
+    "word": "Delicacy",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈdel.ɪ.kə.si/",
+    "meaning": "Cao lương mỹ vị, món quý",
+    "synonym": "Specialty",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "In some countries, roasted crickets are enjoyed as a popular delicacy."
+  },
+  {
+    "word": "Aroma",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/əˈrəʊ.mə/",
+    "meaning": "Mùi hương dễ chịu của đồ ăn",
+    "synonym": "Fragrance",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "The rich aroma of roasted coffee beans welcomingly filled the main lobby."
+  },
+  {
+    "word": "Garnish",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈɡɑː.nɪʃ/",
+    "meaning": "Trang trí (món ăn)",
+    "synonym": "Adorn",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "The cook chose to garnish the soup bowl with green herb strips."
+  },
+  {
+    "word": "Mouth-watering",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˈmaʊθˌwɔː.tər.ɪŋ/",
+    "meaning": "Thèm chảy nước miếng",
+    "synonym": "Appetizing",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "A mouth-watering row of cream cakes tempted us inside the shop window."
+  },
+  {
+    "word": "Palatable",
+    "level": "C2",
+    "pos": "adj",
+    "pronunciation": "/ˈpæl.ə.tə.bəl/",
+    "meaning": "Ngon lành, dễ nhai nuốt",
+    "synonym": "Tasty",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "Adding honey made the bitter juice far more palatable for young boys."
+  },
+  {
+    "word": "Condiment",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈkɒn.dɪ.mənt/",
+    "meaning": "Gia vị ăn kèm",
+    "synonym": "Seasoning",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "Chili sauce is an indispensable condiment for deep fried street meats."
+  },
+  {
+    "word": "Perishable",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈper.ɪ.ʃə.bəl/",
+    "meaning": "Dễ bị ôi thiu hỏng hóc",
+    "synonym": "Spoilable",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "Fresh seafood is highly perishable and must be consumed within a day."
+  },
+  {
+    "word": "Nourish",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/ˈnʌr.ɪʃ/",
+    "meaning": "Nuôi nấng, cấp dưỡng chất",
+    "synonym": "Sustain",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "Eating diverse organic greens helps to nourish our gut bacterial colony."
+  },
+  {
+    "word": "Indulgent",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ɪnˈdʌl.dʒənt/",
+    "meaning": "Thỏa thuê dấn thân (ăn ngon)",
+    "synonym": "Pampering",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "A hot fudge sundae is an indulgent dessert that deserves occasional peaks."
+  },
+  {
+    "word": "Unappetizing",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ʌnˈæp.ɪ.taɪ.zɪŋ/",
+    "meaning": "Trông không ngon, dở tê",
+    "synonym": "Distasteful",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "The cold, soggy rice looked highly unappetizing to the tired workers."
+  },
+  {
+    "word": "Bland",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/blænd/",
+    "meaning": "Nhạt nhẽo, thiếu muối",
+    "synonym": "Flavorless",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "Without seasoning, boiled chicken breast is incredibly dry and bland."
+  },
+  {
+    "word": "Gastronomy",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/ɡæsˈtrɒn.ə.mi/",
+    "meaning": "Nghệ thuật ẩm thực sành ăn",
+    "synonym": "Culinary art",
+    "topic": "Nấu ăn và đồ ăn",
+    "example": "The book explores French molecular gastronomy and modern kitchen chemistry."
+  },
+  {
+    "word": "Ecstatic",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ɪkˈstæt.ɪk/",
+    "meaning": "Rất hạnh phúc, cực kỳ sung sướng",
+    "synonym": "Elated",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "The parents were ecstatic when their child won the national piano competition."
+  },
+  {
+    "word": "Apprehensive",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˌæp.rɪˈhen.sɪv/",
+    "meaning": "E dè lo sợ, ngần ngại",
+    "synonym": "Anxious",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "The candidate felt fully apprehensive before walking into the interview chamber."
+  },
+  {
+    "word": "Impeccable",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ɪmˈpek.ə.bəl/",
+    "meaning": "Hoàn hảo, không có tì vết",
+    "synonym": "Flawless",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "She greeted the foreign leaders with impeccable behavior and manners."
+  },
+  {
+    "word": "Striking",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˈstraɪ.kɪŋ/",
+    "meaning": "Nổi bật, dễ gây ấn tượng",
+    "synonym": "Eye-catching",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "The model has striking blue eyes matched with dark curly hair strands."
+  },
+  {
+    "word": "Sullen",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈsʌl.ən/",
+    "meaning": "Ủ rũ, hay cau có hờn dỗi",
+    "synonym": "Morose",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "The boy had a sullen look on his face because he wasn’t allowed to go out."
+  },
+  {
+    "word": "Grandiose",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈɡræn.di.əʊs/",
+    "meaning": "Hùng vĩ, phô trương to tát",
+    "synonym": "Magnificent",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "His grandiose speaking styles drew laugh-outs rather than respect from delegates."
+  },
+  {
+    "word": "Elated",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/iˈleɪ.tɪd/",
+    "meaning": "Phấn khởi, vui sướng bay bổng",
+    "synonym": "Thrilled",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "The runner felt elated as he crossed the finish line in first position."
+  },
+  {
+    "word": "Disheveled",
+    "level": "C2",
+    "pos": "adj",
+    "pronunciation": "/dɪˈʃev.əld/",
+    "meaning": "Nhếch nhác, đầu tóc rối bời",
+    "synonym": "Untidy",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "He walked out of the library looking disheveled after working all night."
+  },
+  {
+    "word": "Despondent",
+    "level": "C2",
+    "pos": "adj",
+    "pronunciation": "/dɪˈspɒn.dənt/",
+    "meaning": "Nản lòng thoái chí, tuyệt vọng",
+    "synonym": "Dejected",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "The team felt despondent after failing to score in the last five minutes."
+  },
+  {
+    "word": "Charismatic",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˌkær.ɪzˈmæt.ɪk/",
+    "meaning": "Lôi cuốn, có uy lực thu hút",
+    "synonym": "Captivating",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "The charismatic politician easily gathered crowds in the central square."
+  },
+  {
+    "word": "Gloom",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ɡluːm/",
+    "meaning": "Sự u ám, nỗi sầu muộn",
+    "synonym": "Melancholy",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "The constant clouds and rain did not ease the gloom that fell on the castle."
+  },
+  {
+    "word": "Slender",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˈslen.dər/",
+    "meaning": "Thon thả, thanh mảnh mảnh khảnh",
+    "synonym": "Slim",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "She has slender arms and elegant postures that suit traditional dresses."
+  },
+  {
+    "word": "Exuberant",
+    "level": "C2",
+    "pos": "adj",
+    "pronunciation": "/ɪɡˈzjuː.bər.ənt/",
+    "meaning": "Hân hoan, tràn đầy sức sống",
+    "synonym": "Vibrant",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "The fans erupted in exuberant cheers as their representative accepted the trophy."
+  },
+  {
+    "word": "Indifferent",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ɪnˈdɪf.ər.ənt/",
+    "meaning": "Thờ ơ, bàng quan lãnh đạm",
+    "synonym": "Unconcerned",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "How can you remain indifferent to the struggles of homeless children?"
+  },
+  {
+    "word": "Dazzling",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˈdæz.lɪŋ/",
+    "meaning": "Rực rỡ chói lòa, lộng lẫy",
+    "synonym": "Splendid",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "Our visitor was welcomed with a dazzling smile and warm floral necklaces."
+  },
+  {
+    "word": "Agitated",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈædʒ.ɪ.teɪ.tɪd/",
+    "meaning": "Kích động lo âu bồn chồn",
+    "synonym": "Perturbed",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "Her voice sounded agitated when discussing the sudden closure of the laboratory."
+  },
+  {
+    "word": "Placid",
+    "level": "C2",
+    "pos": "adj",
+    "pronunciation": "/ˈplæs.ɪd/",
+    "meaning": "Bình yên, điềm tĩnh ôn hòa",
+    "synonym": "Serene",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "The dog was of a placid nature, never barking at neighborhood children."
+  },
+  {
+    "word": "Unyielding",
+    "level": "C2",
+    "pos": "adj",
+    "pronunciation": "/ʌnˈjiːl.dɪŋ/",
+    "meaning": "Kiên cường bất khuất không lùi",
+    "synonym": "Obstinate",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "Through unyielding determination, she fought for equal salaries in the firm."
+  },
+  {
+    "word": "Apathetic",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˌæp.əˈθet.ɪk/",
+    "meaning": "Hờ hững vô tình hờ hững",
+    "synonym": "Passive",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "Students have grown apathetic about municipal updates and global reports."
+  },
+  {
+    "word": "Resolute",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈrez.ə.luːt/",
+    "meaning": "Quyết tâm vững chí, kiên định",
+    "synonym": "Determined",
+    "topic": "Mô tả ngoại hình và cảm xúc",
+    "example": "The mayor remained resolute in his resolve to convert coal cells into public greenways."
+  },
+  {
+    "word": "Canvas",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈkæn.vəs/",
+    "meaning": "Vải toan vẽ tranh",
+    "synonym": "Easel board",
+    "topic": "Mô tả tranh vẽ",
+    "example": "The painter applied heavy thick strokes onto the pristine white canvas."
+  },
+  {
+    "word": "Palette",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈpæl.ət/",
+    "meaning": "Bảng màu, tông màu nghệ sĩ",
+    "synonym": "Spectrum",
+    "topic": "Mô tả tranh vẽ",
+    "example": "A muted palette of grey and olive depicts the lonely harbor view beautifully."
+  },
+  {
+    "word": "Portray",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/pɔːˈtreɪ/",
+    "meaning": "Khắc họa họa hình miêu tả",
+    "synonym": "Depict",
+    "topic": "Mô tả tranh vẽ",
+    "example": "The central oil scene strives to portray life in colonial market plazas."
+  },
+  {
+    "word": "Vibrant",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˈvaɪ.brənt/",
+    "meaning": "Rực rỡ, sống động tràn sức",
+    "synonym": "Vivid",
+    "topic": "Mô tả tranh vẽ",
+    "example": "The mural utilizes vibrant yellow paint to highlight spring morning details."
+  },
+  {
+    "word": "Intricate",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈn.trɪ.kət/",
+    "meaning": "Phức tạp tỉ mỉ từng chi tiết",
+    "synonym": "Elaborate",
+    "topic": "Mô tả tranh vẽ",
+    "example": "We can see intricate geometric stars embedded in the mosque walls."
+  },
+  {
+    "word": "Abstract",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/ˈæb.strækt/",
+    "meaning": "Trừu tượng phi hiện thực",
+    "synonym": "Non-realistic",
+    "topic": "Mô tả tranh vẽ",
+    "example": "The collection shows abstract shapes portraying human emotions through metal blocks."
+  },
+  {
+    "word": "Miniature",
+    "level": "adj",
+    "pronunciation": "/ˈmɪn.ə.tʃər/",
+    "meaning": "Thu nhỏ tí hon siêu nhẹ",
+    "synonym": "Teeny",
+    "topic": "Mô tả tranh vẽ",
+    "example": "Artisans designed a miniature model of the imperial castle for display."
+  },
+  {
+    "word": "Monochrome",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈmɒn.ə.krəʊm/",
+    "meaning": "Đơn sắc, chỉ dùng một màu",
+    "synonym": "Greyscale",
+    "topic": "Mô tả tranh vẽ",
+    "example": "The black ink draws create a solemn monochrome effect across the parchment."
+  },
+  {
+    "word": "Brushwork",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/ˈbrʌʃ.wɜːk/",
+    "meaning": "Bút pháp, nét mực đường cọ",
+    "synonym": "Strokes style",
+    "topic": "Mô tả tranh vẽ",
+    "example": "Her vigorous brushwork commands visual energy that captivates amateur visitors."
+  },
+  {
+    "word": "Avant-garde",
+    "level": "C2",
+    "pos": "adj",
+    "pronunciation": "/ˌæv.ɒ̃ˈɡɑːd/",
+    "meaning": "Tiên phong, phá cách táo bạo",
+    "synonym": "Radical",
+    "topic": "Mô tả tranh vẽ",
+    "example": "Avant-garde exhibitions often face heavy media critique prior to classic honors."
+  },
+  {
+    "word": "Symmetric",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/sɪˈmet.rɪk/",
+    "meaning": "Đối xứng, cân đối hoàn toàn",
+    "synonym": "Balanced",
+    "topic": "Mô tả tranh vẽ",
+    "example": "The mosaic design is perfectly symmetric around the central circular logo."
+  },
+  {
+    "word": "Focal",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈfəʊ.kəl/",
+    "meaning": "Trung tâm điểm nhấn chú ý",
+    "synonym": "Central",
+    "topic": "Mô tả tranh vẽ",
+    "example": "A single bright red dress acts as the focal subject of the dark street."
+  },
+  {
+    "word": "Texture",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈteks.tʃər/",
+    "meaning": "Kết cấu thớ lằn bề mặt",
+    "synonym": "Feel",
+    "topic": "Mô tả tranh vẽ",
+    "example": "Rough oil texture makes the autumn leaves appear alive and touchable."
+  },
+  {
+    "word": "Saturated",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈsætʃ.ər.eɪ.tɪd/",
+    "meaning": "Bão hòa đậm màu",
+    "synonym": "Deep-colored",
+    "topic": "Mô tả tranh vẽ",
+    "example": "Avoid highly saturated reds if you want to evoke tranquil room states."
+  },
+  {
+    "word": "Juxtapose",
+    "level": "C2",
+    "pos": "v",
+    "pronunciation": "/ˌdʒʌk.stəˈpəʊz/",
+    "meaning": "Đặt cạnh nhau tạo tương phản",
+    "synonym": "Contrast",
+    "topic": "Mô tả tranh vẽ",
+    "example": "Modern paintings juxtapose urban plastic models against historic landscape backgrounds."
+  },
+  {
+    "word": "Serene",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/səˈriːn/",
+    "meaning": "Thanh bình trầm mặc",
+    "synonym": "Peaceful",
+    "topic": "Mô tả tranh vẽ",
+    "example": "A serene ocean sunset layout is painted with soft purple watercolors."
+  },
+  {
+    "word": "Contrast",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈkɒn.trɑːst/",
+    "meaning": "Sự đối lập tương phản",
+    "synonym": "Differences",
+    "topic": "Mô tả tranh vẽ",
+    "example": "The dramatic contrast between glowing stars and deep night sky is unforgettable."
+  },
+  {
+    "word": "Chiaroscuro",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/kiˌɑː.rəˈskjʊə.rə/",
+    "meaning": "Phối sáng tối tương phản lớn",
+    "synonym": "Light and dark",
+    "topic": "Mô tả tranh vẽ",
+    "example": "Renaissance oil masters loved chiaroscuro to build spiritual volume on faces."
+  },
+  {
+    "word": "Render",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈren.dər/",
+    "meaning": "Miêu tả thể hiện, kết xuất",
+    "synonym": "Delineate",
+    "topic": "Mô tả tranh vẽ",
+    "example": "The sketch managed to render the complex glass structures faithfully."
+  },
+  {
+    "word": "Perspective",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/pəˈspek.tɪv/",
+    "meaning": "Phối cảnh góc nhìn ba chiều",
+    "synonym": "Spacial angle",
+    "topic": "Mô tả tranh vẽ",
+    "example": "Without correct perspective, a landscape drawing will look artificial and flat."
+  },
+  {
+    "word": "Archive",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈɑː.kaɪv/",
+    "meaning": "Lưu trữ tài liệu tư liệu",
+    "synonym": "File away",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "We index and archive rare letters from 14th century traders."
+  },
+  {
+    "word": "Chronicle",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈkrɒn.ɪ.kəl/",
+    "meaning": "Ghi chép biên niên sử",
+    "synonym": "Record",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "The monuments chronicle regional naval deployments and battle wins."
+  },
+  {
+    "word": "Artifact",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈɑː.tɪ.fækt/",
+    "meaning": "Cổ vật di tích khảo cổ",
+    "synonym": "Aged object",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "Each clay artifact found at the tomb tells us about cooking tools of ancestors."
+  },
+  {
+    "word": "Preservation",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˌprez.əˈveɪ.ʃən/",
+    "meaning": "Sự bảo lưu gìn giữ hiện trạng",
+    "synonym": "Conservation",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "Wood preservation is difficult when scrolls are exposed to high humidity."
+  },
+  {
+    "word": "Epoch",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/ˈiː.pɒk/",
+    "meaning": "Kỷ nguyên, thời đại trọng đại",
+    "synonym": "Era",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "The atomic explosion marked the beginning of a complex defense epoch."
+  },
+  {
+    "word": "Meticulous",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/mɪˈtɪk.jə.ləs/",
+    "meaning": "Tỉ mỉ, kỹ càng thấu đáo",
+    "synonym": "Scrupulous",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "Archivists carry out meticulous checks of ancient papers using cotton cloths."
+  },
+  {
+    "word": "Legacy",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈleɡ.ə.si/",
+    "meaning": "Di sản vật chất hay học thuyết",
+    "synonym": "Bequest",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "Socrates left a rich philosophical legacy that guides logical inquiry today."
+  },
+  {
+    "word": "Decipher",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/dɪˈsaɪ.fər/",
+    "meaning": "Giải đọc mật mã chữ cổ",
+    "synonym": "Decode",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "Scholars worked on stone plates to decipher ancient scripts successfully."
+  },
+  {
+    "word": "Antiquity",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ænˈtɪk.wə.ti/",
+    "meaning": "Thời đại cổ xưa xập xệ ngày xưa",
+    "synonym": "Ancient times",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "Ruins surviving from classical antiquity draw millions of historic pilgrims."
+  },
+  {
+    "word": "Predecessor",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈpriː.dɪˌses.ər/",
+    "meaning": "Người hoặc vật tiền nhiệm",
+    "synonym": "Forerunner",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "The newer railway engine consumes half the coal of its mechanical predecessor."
+  },
+  {
+    "word": "Excavate",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈek.skə.veɪt/",
+    "meaning": "Đào bới, khai quật khảo cổ",
+    "synonym": "Dig up",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "Archaeologists plan to excavate the river sands for ancient weaponry relics."
+  },
+  {
+    "word": "Inscribe",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ɪnˈskraɪb/",
+    "meaning": "Khắc ghi lên đá sắt",
+    "synonym": "Carve",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "The temple creators decided to inscribe donor titles onto rock gates."
+  },
+  {
+    "word": "Venerable",
+    "level": "C2",
+    "pos": "adj",
+    "pronunciation": "/ˈven.ər.ə.bəl/",
+    "meaning": "Đáng tôn kính, lão thế, cổ kính",
+    "synonym": "Revered",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "We entered the venerable library where age-old books smelled of sweet wood."
+  },
+  {
+    "word": "Primal",
+    "level": "C2",
+    "pos": "adj",
+    "pronunciation": "/ˈpraɪ.məl/",
+    "meaning": "Nguyên bản, sơ sinh sơ khai",
+    "synonym": "Primeval",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "Preserving the primal state of wild marshlands is a national parks target."
+  },
+  {
+    "word": "Aura",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈɔː.rə/",
+    "meaning": "Khí chất, hào quang bầu không khí",
+    "synonym": "Vibe",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "The cathedral's dim candles create an aura of profound mystery and study."
+  },
+  {
+    "word": "Indelible",
+    "level": "C2",
+    "pos": "adj",
+    "pronunciation": "/ɪnˈdel.ə.bəl/",
+    "meaning": "Không khua sạch, không thể tẩy xóa",
+    "synonym": "Unforgettable",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "Defending their land created an indelible bond among citizens of the state."
+  },
+  {
+    "word": "Grave",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ɡreɪv/",
+    "meaning": "Nghiêm trọng, trầm trọng",
+    "synonym": "Critical",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "Failure to record these updates represents a grave risk to scientific historical archives."
+  },
+  {
+    "word": "Unearth",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ʌnˈɜːθ/",
+    "meaning": "Khai quật, phát hiện điều giấu kín",
+    "synonym": "Discover",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "Reporters managed to unearth documents detailing police bribery in 1950."
+  },
+  {
+    "word": "Sovereign",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/ˈsɒv.rɪn/",
+    "meaning": "Nguyên thủ tối cao, nhà vua vương quyền",
+    "synonym": "Ruler",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "The sovereign issued a royal decree banning the import of foreign paper stocks."
+  },
+  {
+    "word": "Custodian",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/kʌsˈtəʊ.di.ən/",
+    "meaning": "Người canh giữ trông nom di vật",
+    "synonym": "Guardian",
+    "topic": "Lịch sử và lưu trữ",
+    "example": "Our libraries act as the primary custodian of old language manuscripts."
+  },
+  {
+    "word": "Cosmopolitan",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˌsɒz.məˈpɒl.ɪ.tən/",
+    "meaning": "Mang tính thế giới, đa văn hóa quốc tế",
+    "synonym": "Multicultural",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "Singapore is a cosmopolitan hub where eastern and western norms meet."
+  },
+  {
+    "word": "Acculturation",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/əˌkʌl.tʃəˈreɪ.ʃən/",
+    "meaning": "Sự hội nhập biến đổi văn hóa đón nhận",
+    "synonym": "Adaptation",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "Living in Hanoi for years trigger gradual acculturation for foreign workers."
+  },
+  {
+    "word": "Eminent",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈem.ɪ.nənt/",
+    "meaning": "Lỗi lạc xuất chúng lừng lẫy",
+    "synonym": "Distinguished",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "An eminent violin designer gave free lessons to poor orphaned children."
+  },
+  {
+    "word": "Folklore",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈfəʊk.lɔːr/",
+    "meaning": "Văn hóa dân gian truyện cổ",
+    "synonym": "Mythology",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "Our grandma loved to recount folklore detailing water buffalo wits."
+  },
+  {
+    "word": "Ritual",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈrɪtʃ.u.əl/",
+    "meaning": "Nghi lễ trang nghiêm thường lệ",
+    "synonym": "Ceremony",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "Brewing morning green tea is a sacred daily ritual for elders."
+  },
+  {
+    "word": "Patronage",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈpæt.rə.nɪdʒ/",
+    "meaning": "Sự bảo trợ tài chính nâng đỡ",
+    "synonym": "Sponsorship",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "The arts center survives on private patronage and small state donations."
+  },
+  {
+    "word": "Masterpiece",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈmɑː.stə.piːs/",
+    "meaning": "Kiệt tác kiệt xuất xuất chúng",
+    "synonym": "Priceless work",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "The temple carved on wood is considered a religious masterwork or masterpiece."
+  },
+  {
+    "word": "Assimilation",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/əˌsɪm.ɪˈleɪ.ʃən/",
+    "meaning": "Sự đồng hóa, thu nạp học hỏi",
+    "synonym": "Integration",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "Complete assimilation is not requested; immigrant tribes should keep core practices."
+  },
+  {
+    "word": "Exquisite",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ɪkˈskwɪz.ɪt/",
+    "meaning": "Tuyệt hảo, tinh tế rực rỡ lộng lẫy",
+    "synonym": "Exceptional",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "An exquisite selection of old ceramics was displayed at the autumn gallery."
+  },
+  {
+    "word": "Connoisseur",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/ˌkɒn.əˈsɜːr/",
+    "meaning": "Người sành sỏi chuyên gia thưởng ngoạn",
+    "synonym": "Expert critic",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "Ask a tea connoisseur if you wish to verify the age of dry leaf stems."
+  },
+  {
+    "word": "Homogeneous",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˌhɒm.əˈdʒiː.ni.əs/",
+    "meaning": "Đồng đều đồng loại thuần nhất",
+    "synonym": "Uniform",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "The isolated island retains a homogeneous language pool with zero loan words."
+  },
+  {
+    "word": "Norms",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/nɔːmz/",
+    "meaning": "Bản sắc chuẩn mực văn hóa ứng xử",
+    "synonym": "Standards",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "Social norms dictate taking shoes off at entrance steps of traditional houses."
+  },
+  {
+    "word": "Unorthodox",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ʌnˈɔː.θə.dɒks/",
+    "meaning": "Pá cách lệch chuẩn, không chính thống",
+    "synonym": "Unconventional",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "Her unorthodox teaching styles yielded surprisingly high English scores."
+  },
+  {
+    "word": "Invaluable",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ɪnˈvæl.jə.bəl/",
+    "meaning": "Vô giá cực kỳ quan trọng hữu ích",
+    "synonym": "Priceless",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "These historic carvings supply invaluable evidence of ancient coastal maps."
+  },
+  {
+    "word": "Pomp",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/pɒmp/",
+    "meaning": "Nghi lễ lộng lẫy phô trương xa hoa",
+    "synonym": "Magnificence",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "Coronation days are celebrated with classic pomp and historical military marching."
+  },
+  {
+    "word": "Symphony",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈsɪm.fə.ni/",
+    "meaning": "Bản giao hưởng",
+    "synonym": "Orchestra show",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "The local orchestra plays a beautiful symphony under the stars."
+  },
+  {
+    "word": "Synthesize",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈsɪn.θə.saɪz/",
+    "meaning": "Tổng hợp điều chế phối hợp",
+    "synonym": "Blend",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "Writers try to synthesize historic diary entries to tell smooth folk tales."
+  },
+  {
+    "word": "Enthrall",
+    "level": "C2",
+    "pos": "v",
+    "pronunciation": "/hi'θrol/",
+    "meaning": "Thu hút mê hoặc lôi cuốn mạnh",
+    "synonym": "Captivate",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "Her breathtaking performance on stage managed to enthrall the full theater room."
+  },
+  {
+    "word": "Secular",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˈsek.jə.lər/",
+    "meaning": "Thuộc thế tục, ngoài nhà thờ tôn giáo",
+    "synonym": "Non-religious",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "Democratic laws seek to safeguard secular state platforms from church interference."
+  },
+  {
+    "word": "Preserve",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/prɪˈzɜːv/",
+    "meaning": "Lưu giữ gìn giữ tính toàn nguyên",
+    "synonym": "Maintain",
+    "topic": "Văn hóa và nghệ thuật",
+    "example": "Museum custodians seek to preserve ancient lacquer paintings for students."
+  },
+  {
+    "word": "Demographic",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌdem.əˈɡræf.ɪk/",
+    "meaning": "Nhân khẩu học, nhóm đặc điểm đối tượng",
+    "synonym": "Audience group",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "The sports app targets a youthful and active demographic."
+  },
+  {
+    "word": "Persuade",
+    "level": "B2",
+    "pos": "v",
+    "pronunciation": "/pəˈsweɪd/",
+    "meaning": "Thuyết phục dỗ ngọt",
+    "synonym": "Convince",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "Repetitive ads are designed to persuade users to subscribe to high rates."
+  },
+  {
+    "word": "Clickbait",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈklɪk.beɪt/",
+    "meaning": "Giật gân câu view tin xàm câu khách",
+    "synonym": "Vague lead-in",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "Do not build clickbait headers if you wish to build genuine journalism."
+  },
+  {
+    "word": "Saturate",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈsætʃ.ər.eɪt/",
+    "meaning": "Phủ sóng bão hòa, làm ngập đầy",
+    "synonym": "Drench",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "Tech giants saturate the commercial grids prior to launching smartphone designs."
+  },
+  {
+    "word": "Endorse",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ɪnˈdɔːs/",
+    "meaning": "Quảng bá ủng hộ đứng sau thương hiệu",
+    "synonym": "Promote",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "Football idols earn millions to endorse energy waters on television."
+  },
+  {
+    "word": "Consolidated",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/kənˈsɒl.ɪ.deɪ.tɪd/",
+    "meaning": "Hợp nhất, kiên cố hóa vững chắc",
+    "synonym": "Unified",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "The media sector was consolidated under three multi-industry conglomerate heads."
+  },
+  {
+    "word": "Manipulation",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/məˌnɪp.jəˈleɪ.ʃən/",
+    "meaning": "Sự thao túng uốn nắn thông tin",
+    "synonym": "Exploitative control",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "The investigation uncovered clear manipulation of survey ratings by local admins."
+  },
+  {
+    "word": "Disseminate",
+    "level": "C2",
+    "pos": "v",
+    "pronunciation": "/dɪˈsem.ɪ.neɪt/",
+    "meaning": "Lan truyền tuyên truyền phát tin rộng rãi",
+    "synonym": "Spread",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "Health centers use chat servers to disseminate coronavirus protection models."
+  },
+  {
+    "word": "Sensational",
+    "level": "B2",
+    "pos": "adj",
+    "pronunciation": "/senˈseɪ.ʃən.əl/",
+    "meaning": "Giật gân kỳ lạ bất ngờ vang dội",
+    "synonym": "Shocking",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "Tabloid press prints sensational cover messages to attract fast airport sales."
+  },
+  {
+    "word": "Broadcaster",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈbrɔːd.kɑː.stər/",
+    "meaning": "Nhà phát thanh truyền hình",
+    "synonym": "Radio channel",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "The national broadcaster displays history documentaries on holiday Sundays."
+  },
+  {
+    "word": "Immersive",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ɪˈmɜː.sɪv/",
+    "meaning": "Sâu sắc chìm đắm nhập vai hoàn toàn",
+    "synonym": "Enveloping",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "The theater room uses surrounding speakers to supply an immersive film setup."
+  },
+  {
+    "word": "Banish",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈbæn.ɪʃ/",
+    "meaning": "Xua đuổi, ngăn chặn vĩnh viễn tống khứ",
+    "synonym": "Exile",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "Modern boards voted to banish tobacco commercials from internet spaces."
+  },
+  {
+    "word": "Misinformation",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˌmɪs.ɪn.fəˈmeɪ.ʃən/",
+    "meaning": "Thông tin sai lệch ngoài ý muốn",
+    "synonym": "False reports",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "The platform uses AI agents to target public coordinate misinformation."
+  },
+  {
+    "word": "Gimmick",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈɡɪm.ɪk/",
+    "meaning": "Chiêu trò mẹo nhỏ khôn lỏi nhằm câu khách",
+    "synonym": "Ploy",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "The limited golden cover was a clever marketing gimmick to push purchases."
+  },
+  {
+    "word": "Bias",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈbaɪ.əs/",
+    "meaning": "Sự thiên vị lệch lạc phiến diện",
+    "synonym": "Prejudice",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "Critics pointed out clear bias towards government-funded health models."
+  },
+  {
+    "word": "Subliminal",
+    "level": "C2",
+    "pos": "adj",
+    "pronunciation": "/ˌsʌbˈlɪm.ɪ.nəl/",
+    "meaning": "Thuộc tiềm thức thầm kín",
+    "synonym": "Implicit",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "Background acoustic rhythms in shopping malls can act as a subliminal shopping call."
+  },
+  {
+    "word": "Publicity",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/pʌbˈlɪs.ə.ti/",
+    "meaning": "Sự công khai, danh tiếng sự chú ý truyền thông",
+    "synonym": "Exposure",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "The company drew severe negative publicity following the wastewater leaking scandal."
+  },
+  {
+    "word": "Credibility",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌkred.əˈbɪl.ə.ti/",
+    "meaning": "Độ đáng tin, tin cậy uy tín",
+    "synonym": "Trustworthiness",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "We support independent fact-checkers to repair our channel's visual credibility."
+  },
+  {
+    "word": "Slogan",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈsləʊ.ɡən/",
+    "meaning": "Khẩu hiệu dễ nhớ ngắn gọn",
+    "synonym": "Tagline",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "Their slogan was translated into ten languages for European launches."
+  },
+  {
+    "word": "Exaggerated",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ɪɡˈzædʒ.ə.reɪ.tɪd/",
+    "meaning": "Phóng đại quá đà, thổi phồng quá lố",
+    "synonym": "Inflated",
+    "topic": "Truyền thông và quảng cáo",
+    "example": "The company's exaggerated performance metrics drew audit checks from authorities."
+  },
+  {
+    "word": "Diplomacy",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/dɪˈpləʊ.mə.si/",
+    "meaning": "Hoạt động ngoại giao đàm phòng",
+    "synonym": "Statesmanship",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "Resolving maritime border lines demands exquisite skills in international diplomacy."
+  },
+  {
+    "word": "Bilateral",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˌbaɪˈlæt.ər.əl/",
+    "meaning": "Song phương hai bên cam kết",
+    "synonym": "Two-party",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "Both states signed a bilateral security treaty protecting local marine routes."
+  },
+  {
+    "word": "Sanction",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˈsæŋk.ʃən/",
+    "meaning": "Lệnh trừng phạt kinh tế chính trị",
+    "synonym": "Punitive measure",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "The government raised severe sanctions forbidding high-tech microprocessor shipments."
+  },
+  {
+    "word": "Treaty",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈtriː.ti/",
+    "meaning": "Hiệp ước văn bản hiệp định quốc gia",
+    "synonym": "Accord",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "Nations met in Kyoto to sign the historic carbon emission decrease treaty."
+  },
+  {
+    "word": "Consensus",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/kənˈsen.səs/",
+    "meaning": "Sự đồng thuận chung, nhất trí",
+    "synonym": "Agreement",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "Delegates struggled but finally established a consensus on immigration borders."
+  },
+  {
+    "word": "Alliance",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/əˈlaɪ.əns/",
+    "meaning": "Khối liên minh bang giao",
+    "synonym": "Coalition",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "Four democratic states confirmed an alliance to safeguard airspace pathways."
+  },
+  {
+    "word": "Hegemony",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/hɪˈɡem.ə.ni/",
+    "meaning": "Bá quyền, quyền bá chủ thống trị dồi dào",
+    "synonym": "Dominance",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "The republic successfully maintained economic hegemony across the region."
+  },
+  {
+    "word": "Unilateral",
+    "level": "C1",
+    "pos": "adj",
+    "pronunciation": "/ˌjuː.nɪˈlæt.ər.əl/",
+    "meaning": "Đơn phương tự ý một phía",
+    "synonym": "Single-sided",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "A unilateral increase of customs tax raised immediate angry responses from buyers."
+  },
+  {
+    "word": "Ambassador",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/æmˈbæs.ə.dər/",
+    "meaning": "Nhân vật đại sứ toàn quyền",
+    "synonym": "Diplomat envoy",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "The newly elected ambassador traveled to London to open communication bridges."
+  },
+  {
+    "word": "Ratify",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈræt.ɪ.faɪ/",
+    "meaning": "Phê bảo phê chuẩn thông tin hiệp định",
+    "synonym": "Formally approve",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "The senate voted to ratify the environmental pact this Tuesday afternoon."
+  },
+  {
+    "word": "Jurisdiction",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌdʒʊə.rɪsˈdɪk.ʃən/",
+    "meaning": "Quyền tài phán, phạm vi thẩm quyền",
+    "synonym": "Legal authority",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "Domestic crime rules do not fall under foreign army court jurisdiction."
+  },
+  {
+    "word": "Geopolitics",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌdʒiː.əʊˈpɒl.ə.tɪks/",
+    "meaning": "Địa chính trị học",
+    "synonym": "Global strategy",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "Natural gas pipelines represent a critical lever in local geopolitics."
+  },
+  {
+    "word": "Embargo",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/ɪmˈbɑː.ɡəʊ/",
+    "meaning": "Cấm vận giao thương",
+    "synonym": "Trade freeze",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "Imposing a total trade embargo blocked all exports of grain and medicine."
+  },
+  {
+    "word": "Coercion",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/kəʊˈɜː.ʃən/",
+    "meaning": "Sự cưỡng chế áp đặt dọa nạt",
+    "synonym": "Intimidation",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "Borders should be negotiated peacefully, free from global military coercion."
+  },
+  {
+    "word": "Veto",
+    "level": "C1",
+    "pos": "v",
+    "pronunciation": "/ˈviː.təʊ/",
+    "meaning": "Phủ quyết quyết định bác đạt",
+    "synonym": "Reject",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "The council members utilized their status to veto the resolution proposal."
+  },
+  {
+    "word": "Reconciliation",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌrek.ənˌsɪl.iˈeɪ.ʃən/",
+    "meaning": "Sự giảng hòa, hòa giải gắn bó",
+    "synonym": "Pacification",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "Peace acts opened doors for reconciliation after decade-long fighting loops."
+  },
+  {
+    "word": "Tariff",
+    "level": "B2",
+    "pos": "n",
+    "pronunciation": "/ˈtær.ɪf/",
+    "meaning": "Thuế quan nhập khẩu áp ranh",
+    "synonym": "Import tax",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "A twenty percent tariff on gas prompted users to switch to wind choices."
+  },
+  {
+    "word": "Referendum",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/ˌref.əˈren.dəm/",
+    "meaning": "Cuộc trưng trưng cầu ý dân",
+    "synonym": "Direct vote",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "The state decided to run a public referendum regarding nuclear power storage."
+  },
+  {
+    "word": "Constituent",
+    "level": "C1",
+    "pos": "n",
+    "pronunciation": "/kənˈstɪtʃ.u.ənt/",
+    "meaning": "Cử tri đại biểu bầu cử",
+    "synonym": "Electorate",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "Unresponsive delegates face swift rejection by their regional constituent base."
+  },
+  {
+    "word": "Demagogue",
+    "level": "C2",
+    "pos": "n",
+    "pronunciation": "/ˈdem.ə.ɡɒɡ/",
+    "meaning": "Kẻ mị dân mị dân lôi kéo",
+    "synonym": "Rubble-rouser",
+    "topic": "Chính trị và quan hệ quốc tế",
+    "example": "The demagogue targeted simple fears to split the neighborhood voters."
   }
 ]
+

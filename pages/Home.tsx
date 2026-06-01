@@ -62,7 +62,10 @@ export const Home: React.FC<HomeProps> = ({ onNavigate }) => {
           </header>
 
           {/* Daily Vocabulary Section */}
-          <div className="bg-white dark:bg-surface-dark rounded-[32px] p-8 shadow-sm border border-slate-100 dark:border-slate-800 relative overflow-hidden group">
+          <div 
+            onClick={() => onNavigate(PageType.VOCABULARY)}
+            className="bg-white dark:bg-surface-dark rounded-[32px] p-8 shadow-sm border border-slate-100 dark:border-slate-800 relative overflow-hidden group cursor-pointer hover:border-primary transition-all"
+          >
             <div className="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity pointer-events-none">
               <span className="material-symbols-outlined text-8xl">translate</span>
             </div>
@@ -72,9 +75,9 @@ export const Home: React.FC<HomeProps> = ({ onNavigate }) => {
                   <span className="material-symbols-outlined text-primary filled">menu_book</span>
                   Vocabulary Hàng Ngày
                 </h2>
-                <p className="text-xs font-bold text-slate-400 uppercase tracking-widest mt-1">Phòng lab từ vựng (5 từ/ngày)</p>
+                <p className="text-xs font-bold text-slate-400 uppercase tracking-widest mt-1">Phòng lab từ vựng (5 từ/ngày) • Bấm để luyện Game & Flashcards</p>
               </div>
-              <span className="px-3 py-1 bg-accent-gold/20 text-orange-700 text-[10px] font-bold rounded-full">Dành riêng cho Band 5.5+</span>
+              <span className="px-3 py-1 bg-accent-gold/20 text-orange-700 text-[10px] font-bold rounded-full animate-pulse">Trải nghiệm Spaced Repetition</span>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-5 gap-3">

@@ -8,7 +8,8 @@ export enum PageType {
   SPEAKING_TUTOR = 'speaking_tutor',
   WRITING_FEEDBACK = 'writing_feedback',
   LISTENING_TEST = 'listening_test',
-  READING_TEST = 'reading_test'
+  READING_TEST = 'reading_test',
+  VOCABULARY = 'vocabulary'
 }
 
 export interface SkillProgress {

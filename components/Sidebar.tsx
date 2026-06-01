@@ -10,6 +10,7 @@ interface SidebarProps {
 export const Sidebar: React.FC<SidebarProps> = ({ current, onNavigate }) => {
   const menuItems = [
     { type: PageType.HOME, label: 'Dashboard', icon: 'dashboard' },
+    { type: PageType.VOCABULARY, label: 'Từ vựng Spaced Rep', icon: 'translate' },
     { type: PageType.PRACTICE, label: 'Luyện tập', icon: 'menu_book' },
     { type: PageType.ROADMAP, label: 'Lộ trình AI', icon: 'route' },
     { type: PageType.ANALYTICS, label: 'Thống kê', icon: 'insights' },
